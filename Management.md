@@ -32,4 +32,4 @@ Tasks souhaitées:
   - Component system simple
 * Animations
   - Skeletal mesh
-  - Vertex animation (?))
+  - Vertex animation (?)
