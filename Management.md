@@ -1,6 +1,6 @@
 Rendu voulu:
 ---
-Jeu de puzzle scénaristique utilisant des mécaniques "non-euclidienne" (portails et scènes imbriquées) inspiré de jeux comme Portal et The Talos Principle.
+Jeu de puzzle scénaristique à la première personne utilisant des mécaniques "non-euclidienne" (portails et scènes imbriquées) inspiré de jeux comme Portal et The Talos Principle.
 
 ![talos_principle](uploads/337d89e581c844af305ccea25bf74c2d/talos_principle.jpeg)
 
