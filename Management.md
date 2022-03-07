@@ -1,3 +1,11 @@
+Rendu voulu:
+---
+Jeu de puzzle scénaristique utilisant des mécaniques "non-euclidienne" (portails et scènes imbriquées) inspiré de jeux comme Portal et The Talos Principle.
+
+![talos_principle](uploads/337d89e581c844af305ccea25bf74c2d/talos_principle.jpeg)
+
+![portal-corner](uploads/6bb17a25be8093ebc20eaa2271f50c35/portal-corner.jpg)
+
 Tasks souhaitées:
 ---
 - Camera:
