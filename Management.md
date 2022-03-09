@@ -43,3 +43,31 @@ Tasks souhaitées:
   - Serialization (10h)
 
 Ordre:
+---
+Maths
+PCH
+Rendering system
+Editor viewport
+LIT
+Resource Manager
+Scritping
+Components System
+Debug
+Serialization
+Hot reload
+Implémentations Editor/Game
+PhysX
+Event system
+Multithreading
+Non euclidean
+Post process
+Content browser
+PBR
+Animation
+Shader scripting
+Sound manager
+Particle system
+UI
+User accessibility
+HUB
+Profiling
