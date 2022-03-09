@@ -4,10 +4,7 @@ Jeu de puzzle scénaristique à la première personne utilisant des mécaniques 
 
 Solarized dark             |  Solarized Ocean
 :-------------------------:|:-------------------------:
-![talos](uploads/337d89e581c844af305ccea25bf74c2d/talos_principle.jpeg)  |  ![portal](uploads/6bb17a25be8093ebc20eaa2271f50c35/portal-corner.jpg)
-
-img[alt=talos] { width: 200px; }
-img[alt=portal] { width: 200px; }
+<img src="uploads/337d89e581c844af305ccea25bf74c2d/talos_principle.jpeg" alt="talos" style="width:200px;"/> |  <img src="uploads/6bb17a25be8093ebc20eaa2271f50c35/portal-corner.jpg" alt="talos" style="width:200px;"/>
 
 
 Tasks souhaitées:
