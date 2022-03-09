@@ -42,7 +42,7 @@ Tasks souhaitées:
   - Multithreading (25h)
   - Serialization (10h)
 
-Ordre:
+Ordre de priorité:
 ---
 * Maths
 * PCH
