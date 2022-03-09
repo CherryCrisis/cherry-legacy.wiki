@@ -8,9 +8,7 @@ Jeu de puzzle scénaristique à la première personne utilisant des mécaniques 
 
 Tasks souhaitées:
 ---
-- Camera:
-  - FPP avec differentes perspectives (30min)
-- Rendering:
+* Rendering:
   - Non-euclidean
      - Portails, stencil et cell system (50h)
   - Portails avec effets post-process différents (3h)
@@ -20,7 +18,13 @@ Tasks souhaitées:
   - ToonShading (30min)
   - Shadows (1h)
   - Particles system (25h)
+  - Camera
+     - FPP avec differentes perspectives (30min)
+  - Animations
+     - Skeletal mesh (5h)
+     - Vertex animation (3h?)
 * Scripting:
+  - Shader Scripting (35h)
   - Mono/SWIG
      - Scripting des components (50h)
      - Scripting de resources (10h)
@@ -37,6 +41,7 @@ Tasks souhaitées:
   - Scene cell system (15h)
   - Skybox par cell (1h)
   - Component system simple (3h)
-* Animations
-  - Skeletal mesh (5h)
-  - Vertex animation (3h?)
+  - Multithreading (25h)
+  - Serialization (10h)
+
+Ordre:
