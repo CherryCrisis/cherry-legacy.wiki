@@ -2,9 +2,10 @@ Rendu voulu:
 ---
 Jeu de puzzle scénaristique à la première personne utilisant des mécaniques "non-euclidienne" (portails et scènes imbriquées) inspiré de jeux comme Portal et The Talos Principle.
 
-<img src="uploads/337d89e581c844af305ccea25bf74c2d/talos_principle.jpeg" alt="talos_principle" width="500"/>
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![](uploads/337d89e581c844af305ccea25bf74c2d/talos_principle.jpeg)  |  ![](uploads/6bb17a25be8093ebc20eaa2271f50c35/portal-corner.jpg" alt="portal-corner)
 
-<img src="uploads/6bb17a25be8093ebc20eaa2271f50c35/portal-corner.jpg" alt="portal-corner" width="500"/>
 
 Tasks souhaitées:
 ---
