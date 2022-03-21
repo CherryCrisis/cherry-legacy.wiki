@@ -58,7 +58,7 @@ Ordre de priorité:
 * Implémentation Editor/Game ❌
 * PhysX                    ❌
 * Event system             ✔️
-* Multithreading           ⏱️
+* Multithreading           ✔️
 * Non euclidean            ❌
 * Post process             ❌
 * Content browser          ⏱️
