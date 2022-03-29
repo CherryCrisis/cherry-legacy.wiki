@@ -50,13 +50,14 @@ Ordre de priorité:
 * Editor viewport          ✔️
 * LIT                      ⏱️
 * Resource Manager         ✔️
+* Input Manager            ✔️
 * Scritping                ⏱️
 * Components System        ⏱️
 * Debug                    ⏱️
 * Serialization            ⏱️
 * Hot reload               ⏱️
 * Implémentation Editor/Game ❌
-* PhysX                    ❌
+* PhysX                    ⏱️
 * Event system             ✔️
 * Multithreading           ✔️
 * Non euclidean            ❌
