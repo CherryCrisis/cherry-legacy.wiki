@@ -53,7 +53,7 @@ Ordre de priorité:
 * Input Manager            ✔️
 * Scritping                ⏱️
 * Components System        ⏱️
-* Debug                    ⏱️
+* Debug                    ✔️
 * Serialization            ⏱️
 * Hot reload               ⏱️
 * Implémentation Editor/Game ❌
