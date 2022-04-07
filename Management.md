@@ -51,15 +51,15 @@ Ordre de priorité:
 * LIT                      ⏱️
 * Resource Manager         ✔️
 * Input Manager            ✔️
-* Scritping                ⏱️
-* Components System        ⏱️
+* Scritping                ✔️
+* Components System        ✔️
 * Debug                    ✔️
 * Serialization            ⏱️
-* Hot reload               ⏱️
-* Implémentation Editor/Game ❌
+* Hot reload               ✔️
+* Implémentation Editor/Game ⏱️
 * PhysX                    ⏱️
 * Event system             ✔️
-* Multithreading           ✔️
+* Multithreading           ⏱️
 * Non euclidean            ❌
 * Post process             ❌
 * Content browser          ⏱️
@@ -69,6 +69,6 @@ Ordre de priorité:
 * Sound manager            ❌
 * Particle system          ❌
 * UI                       ❌
-* User accessibility       ❌
+* User accessibility       ⏱️
 * HUB                      ❌
 * Profiling                ❌
