@@ -48,7 +48,7 @@ Ordre de priorité:
 * PCH                      ✔️
 * Rendering system         ⏱️
 * Editor viewport          ✔️
-* LIT                      ⏱️
+* LIT                      ✔️
 * Resource Manager         ✔️
 * Input Manager            ✔️
 * Scritping                ✔️
@@ -56,13 +56,13 @@ Ordre de priorité:
 * Debug                    ✔️
 * Serialization            ⏱️
 * Hot reload               ✔️
-* Implémentation Editor/Game ⏱️
+* Implémentation Editor/Game ✔️
 * PhysX                    ⏱️
 * Event system             ✔️
 * Multithreading           ✔️
 * Non euclidean            ❌
-* Post process             ❌
-* Content browser          ⏱️
+* Post process             ⏱️
+* Content browser          ✔️
 * PBR                      ❌ 
 * Animation                ❌
 * Shader scripting         ❌
