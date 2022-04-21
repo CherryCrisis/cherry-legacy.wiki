@@ -54,7 +54,7 @@ Ordre de priorité:
 * Scritping                ✔️
 * Components System        ✔️
 * Debug                    ✔️
-* Serialization            ⏱️
+* Serialization            ✔️
 * Hot reload               ✔️
 * Implémentation Editor/Game ✔️
 * PhysX                    ⏱️
