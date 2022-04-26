@@ -51,7 +51,7 @@ Ordre de priorité:
 * LIT                      ✔️
 * Resource Manager         ✔️
 * Input Manager            ✔️
-* Scritping                ✔️
+* Scripting                ✔️
 * Components System        ✔️
 * Debug                    ✔️
 * Serialization            ✔️
@@ -60,7 +60,7 @@ Ordre de priorité:
 * PhysX                    ⏱️
 * Event system             ✔️
 * Multithreading           ✔️
-* Non euclidean            ❌
+* Non-euclidean            ⏱️
 * Post process             ⏱️
 * Content browser          ✔️
 * PBR                      ❌ 
