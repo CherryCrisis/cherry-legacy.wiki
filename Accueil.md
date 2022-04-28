@@ -1,7 +1,7 @@
 ## Cherry Crisis Engine - CCEngine 🍒
 
-### La Cherry Crisis Team (CCTeam) vous présente le moteur, perfectionné pour les jeux non-euclidiens !
-Vous trouverez sur ce wiki toutes la documentation et les recherches, ainsi que les références utilisées.
+### La Cherry Crisis Team (CCTeam) vous présente son moteur, perfectionné pour les jeux non-euclidiens !
+Vous trouverez sur ce wiki toute la documentation nécessaire à son utilisation, les références externes utilisées et les recherches effectuées pour la réalisation de ce dernier.
 
 Vous trouverez ici le lien de notre site web [CCWebsite](https://bmarin00.wixsite.com/cherrycrisis)
 
