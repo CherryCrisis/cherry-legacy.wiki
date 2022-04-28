@@ -70,5 +70,5 @@ Ordre de priorité:
 * Particle system          ❌
 * UI                       ❌
 * User accessibility       ⏱️
-* HUB                      ❌
+* HUB                      ⏱️
 * Profiling                ⏱️
