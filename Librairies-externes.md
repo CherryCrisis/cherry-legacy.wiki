@@ -8,3 +8,4 @@ Voici la liste des librairies que nous avons choisis pour faire notre moteur :
 * OpenAl, alut : Gestion des sons
 * Freetype : Chargement de police d'écriture
 * Swig : Scripting
+* yaml-cpp : Serialization
