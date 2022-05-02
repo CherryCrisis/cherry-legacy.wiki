@@ -13,127 +13,128 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 ### *Resource:* <a name="resource"></a> 
    Les ressources (mesh, texture, shader, ...) sont dérivé d'une classe Resource<T> qui elle même est dérivé de AResource pour permettre une meilleurs gestion par le resource manager.
    Resource<T> posséde des events (OnLoaded, OnPreReloaded, OnReloaded, OnDeleted) auquel tout le monde peut s'abonner.
-   
-   ```c++
-	enum class EResourceState
-	{
-		EMPTY,
-		LOADING,
-		LOADED,
-		DESTROYED,
-	};
 
-	class CCENGINE_API AResource
-	{
-		...
+```c+ +
+enum class EResourceState
+{
+	EMPTY,
+	LOADING,
+	LOADED,
+	DESTROYED,
+};
+
+class CCENGINE_API AResource
+{
+	...
 
 		//Correspond au statut de la ressource
 		std::atomic<EResourceState> m_resourceState;
 
-	        //Correspond au chemin du fichier où ce trouve la ressource
-	        std::filesystem::path m_filepath;
-		
-		virtual void Delete() = 0;
+	//Correspond au chemin du fichier où ce trouve la ressource
+	std::filesystem::path m_filepath;
 
-		...
-	};
+	virtual void Delete() = 0;
 
-	template<class T>
-	class Resource : public AResource
-	{
-		...
+	...
+};
 
-		Event<std::shared_ptr<T>> m_OnLoaded {};
-		Event<std::shared_ptr<T>> m_OnPreReloaded {};
-		Event<std::shared_ptr<T>> m_OnReloaded {};
-		Event<> m_OnDeleted {};
-	
-		void DeleteResource();
-	
-		//Appel l'event m_OnPreReloaded 
-		//Reload la resource
-		//Appel l'event m_OnReloaded 
-		template<typename... Args>
-		static void ReloadResource(std::shared_ptr<T> resource, Args... args);
-		
-		...
-	};
-   ```
-   Exemple d'une class resource :
-   ```c++
-        class MyResource : public Resource<MyResource>
-	{
-		... 
+template<class T>
+class Resource : public AResource
+{
+	...
+
+		Event<std::shared_ptr<T>> m_OnLoaded{};
+	Event<std::shared_ptr<T>> m_OnPreReloaded{};
+	Event<std::shared_ptr<T>> m_OnReloaded{};
+	Event<> m_OnDeleted{};
+
+	void DeleteResource();
+
+	//Appel l'event m_OnPreReloaded 
+	//Reload la resource
+	//Appel l'event m_OnReloaded 
+	template<typename... Args>
+	static void ReloadResource(std::shared_ptr<T> resource, Args... args);
+
+	...
+};
+```
+Exemple d'une class resource :
+```c+ +
+class MyResource : public Resource<MyResource>
+{
+	...
 		MyResource(const char* filepath) : Resource(filepath) {}
-		
-		//Cette fonction est appelé par le ressource manager lorsqu'il charge la ressource
-		static Load(std::shared_ptr<ResourceExemple> resource, ...);
 
-		void Delete() override;
-		void Reload();
-		...
-	};
-   ```
+	//Cette fonction est appelé par le ressource manager lorsqu'il charge la ressource
+	static Load(std::shared_ptr<ResourceExemple> resource, ...);
+
+	void Delete() override;
+	void Reload();
+	...
+};
+```
 
 ### *Resource Manager :* <a name="resource-manager"></a>  
-    Lorsque l'on va vouloir rajouter une ressource celle-ci va être stocké en fonction de son type pour une meilleurs optimisation et eviter les casts.  
+
+Lorsque l'on va vouloir rajouter une ressource celle-ci va être stocké en fonction de son type pour une meilleurs optimisation et eviter les casts.  
  On peut donc avec le resource manager : charger, décharger, recharger, renommer une resource.
 
-   ```c++
-	class ResourceManager : public Singleton<ResourceManager>
-	{
-	private:
-		std::map<std::type_index, std::unique_ptr<AResourcesContainer>> m_resources;
-	
-		//Créer la ressource et l'ajoute dans le resource container correspondant à son type
-		//Si le resource container correspondant au type n'existe pas il est créé
-		template<class T>
-		std::shared_ptr<T> CreateResource(const char* filepath);
-	
-		template<class T, typename... Args>
-		void ResourceManager::AddResourceWithCallback(std::shared_ptr<T> resource,
-			std::shared_ptr<CCCallback::AWrapCallback> wrappedCallback, Args... args);
-	
-	public:
-		// Verifie si la ressource existe déjà (si verifIsExist == true)
-		// Créer la ressource avec CreateResource(filepath);
-		template<class T>
-		std::shared_ptr<T> AddResourceRef(const char* filepath, bool verifIsExist = true);
-	
-		//Créer la ressource avec AddResourceRef()
-		//Load la ressource si elle ne l'est pas déjà
-		//args : ce sont les argument de la fonction static Load(shared_ptr<T>, ...) de la resource
-		template<class T, typename... Args>
-		std::shared_ptr<T> AddResource(const char* filepath, bool verifIsExist, Args... args);
-	
-		//Créer la ressource avec AddResourceRef()
-		//Ajoute la fonction AddResourceWithCallback(...) dans la threadpool
-		//args : ce sont les argument de la fonction static Load(shared_ptr<T>, ...) de la resource
-		//callback correspond a la fonction qui sera appelé par l'event OnLoaded
-		template<class T, typename... Args>
-		std::shared<T> AddResourceMultiThreads(const char* filepath, bool verifIsExist,
-			std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
-	
-		//Renvoit la ressource stocker dans le resource manager voulu avec le filepath
-		template<class T>
-		std::shared_ptr<T> GetResource(const char* filepath);
-	
-		//Decharge toute les ressources qui ne sont pas utilisé
-		void Purge();
-	
-		//Decharge la ressource qui correspond au filepath
-		template<class T>
-		void Remove(const char* filepath);
-	
-		//Reload la ressource qui correspond au filepath
-		template<class T, typename... Args>
-		void Reload(const char* filepath, Args... args);
-	
-		//Rename la ressource qui correspond au filepath par newFilepath
-		template<class T>
-		void Rename(const std::filesystem::path& filepath, const char* newFilepath);
-	};
-   ```
+```c+ +
+class ResourceManager : public Singleton<ResourceManager>
+{
+private:
+	std::map<std::type_index, std::unique_ptr<AResourcesContainer>> m_resources;
+
+	//Créer la ressource et l'ajoute dans le resource container correspondant à son type
+	//Si le resource container correspondant au type n'existe pas il est créé
+	template<class T>
+	std::shared_ptr<T> CreateResource(const char* filepath);
+
+	template<class T, typename... Args>
+	void ResourceManager::AddResourceWithCallback(std::shared_ptr<T> resource,
+		std::shared_ptr<CCCallback::AWrapCallback> wrappedCallback, Args... args);
+
+public:
+	// Verifie si la ressource existe déjà (si verifIsExist == true)
+	// Créer la ressource avec CreateResource(filepath);
+	template<class T>
+	std::shared_ptr<T> AddResourceRef(const char* filepath, bool verifIsExist = true);
+
+	//Créer la ressource avec AddResourceRef()
+	//Load la ressource si elle ne l'est pas déjà
+	//args : ce sont les argument de la fonction static Load(shared_ptr<T>, ...) de la resource
+	template<class T, typename... Args>
+	std::shared_ptr<T> AddResource(const char* filepath, bool verifIsExist, Args... args);
+
+	//Créer la ressource avec AddResourceRef()
+	//Ajoute la fonction AddResourceWithCallback(...) dans la threadpool
+	//args : ce sont les argument de la fonction static Load(shared_ptr<T>, ...) de la resource
+	//callback correspond a la fonction qui sera appelé par l'event OnLoaded
+	template<class T, typename... Args>
+	std::shared<T> AddResourceMultiThreads(const char* filepath, bool verifIsExist,
+		std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
+
+	//Renvoit la ressource stocker dans le resource manager voulu avec le filepath
+	template<class T>
+	std::shared_ptr<T> GetResource(const char* filepath);
+
+	//Decharge toute les ressources qui ne sont pas utilisé
+	void Purge();
+
+	//Decharge la ressource qui correspond au filepath
+	template<class T>
+	void Remove(const char* filepath);
+
+	//Reload la ressource qui correspond au filepath
+	template<class T, typename... Args>
+	void Reload(const char* filepath, Args... args);
+
+	//Rename la ressource qui correspond au filepath par newFilepath
+	template<class T>
+	void Rename(const std::filesystem::path& filepath, const char* newFilepath);
+};
+```
    
 ## Utilisation : <a name="utilisation"></a>  
 
