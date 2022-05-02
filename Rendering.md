@@ -99,6 +99,6 @@ BasicRPipeline::BasicRPipeline()
 ```
 
 ## A venir :
-Plus tard, à partir Scripting C#, il sera possible de programmer en temps reel son propre systeme de rendu, ainsi que ses propres Renderers.
+Plus tard, à partir du scripting C#, il sera possible de programmer en temps reel son propre systeme de rendu, ainsi que ses propres Renderers.
 
 ## References :
