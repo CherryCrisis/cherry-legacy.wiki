@@ -14,7 +14,7 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
    Les ressources (mesh, texture, shader, ...) sont dérivé d'une classe Resource<T> qui elle même est dérivé de AResource pour permettre une meilleurs gestion par le resource manager.
    Resource<T> posséde des events (OnLoaded, OnPreReloaded, OnReloaded, OnDeleted) auquel tout le monde peut s'abonner.
 
-```c+ +
+```c++
 enum class EResourceState
 {
 	EMPTY,
@@ -60,7 +60,7 @@ class Resource : public AResource
 };
 ```
 Exemple d'une class resource :
-```c+ +
+```c++
 class MyResource : public Resource<MyResource>
 {
 	...
@@ -80,7 +80,7 @@ class MyResource : public Resource<MyResource>
 Lorsque l'on va vouloir rajouter une ressource celle-ci va être stocké en fonction de son type pour une meilleurs optimisation et eviter les casts.  
  On peut donc avec le resource manager : charger, décharger, recharger, renommer une resource.
 
-```c+ +
+```c++
 class ResourceManager : public Singleton<ResourceManager>
 {
 private:
