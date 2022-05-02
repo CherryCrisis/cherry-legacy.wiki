@@ -158,10 +158,6 @@ méthodes.
     ```
     Cette méthode créer la ressource et la charge en multithread lorsque la ressource est charger l'event OnLoaded est appelé par le ressource manager sur la thread principale
 
-### Autres méthodes :
-
-- 
-
 ### Création d'un nouveau type de ressource :
 
    ```c++
@@ -187,7 +183,7 @@ méthodes.
 	{
 		ResourceManager* resourceManager = ResourceManager::GetInstance();
 	
-		std::shared_ptr<Model> model = resourceManager->AddResource<Model>("Assets/model.obj", true);
+		std::shared_ptr<MyResource> myResource = resourceManager->AddResource<MyResource>("Assets/myResource.obj", true);
 	}
 
    ```
