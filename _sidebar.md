@@ -5,6 +5,7 @@ Table of contents
 **Documentation:**  
 [Norme](Norme)  
 [Rendering](rendering)  
+[Scripting](scripting)  
 [Resource Manager](Resource Manager)  
 [Input Manager](Input Manager)  
 [Physic Manager](Physic Manager)  
