@@ -15,8 +15,9 @@ Le Physic Manager fait le lien entre le moteur et la librairie.
 Afin de s'adapter au système de Cell, les physiques doivent être calculées relativement à chaque cell et aux entités qui s'y trouvent.  Le système de physique utilise donc le système de pxScene de PhysX permettant de séparer les composant physx de chaque entités et de séparer automatiquement les collisions.
 
 ### *Fonctionnent du Manager :* <a name="manager"></a> 
-L'utilisation de physX est caché derrière une interface afin que l'utilisateur n'est pas besoin d'interagir directement avec la librairie. Ainsi lorsqu'une Behaviour de physique est ajouté à une entité, elle s'enregistre automatiquement auprès de Physic Manager créant un PhysicActor avec la fonction ```Register``` de son type.  
-Lorsqu'une Cell est ajouté, elle s'enregistre automatiquement créant une PhysicScene avec la fonction ```Register```.
+L'utilisation de physX est caché derrière une interface afin que l'utilisateur n'est pas besoin d'interagir directement avec la librairie.  
+Lorsqu'une Behaviour de physique est ajouté à une entité, elle s'enregistre automatiquement auprès de Physic Manager avec la fonction ```Register``` de son type dans un PhysicActor.  
+Le comportement est similaire pour lorsqu'une Cell est ajoutée.
 ```c++
 class CCENGINE_API PhysicManager : public Singleton<PhysicManager>
 {
@@ -37,7 +38,39 @@ public:
 ```
 La suppression est également automatique avec la fonction ```Unregister```.
 
-Lorsque le jeu est lancé, le Physic Manager crée un actor physic (pxActor) par entité ayant enregistré au moins une Behaviour physique puis crée une pxScene par Cell enregistrée.
+Pour les Behaviours, l'enregistrement vérifie l'existance d'un PhysicActor pour l'entité à laquelle elles appartiennent afin d'évité la création de plusieurs pxActor par la suite (actor de la librairie PhysX).
+```c++
+void PhysicManager::Register(Rigidbody* rigidbody)
+{
+	PhysicActor& actor = FindOrCreateActor(rigidbody->GetHost());
+	
+	rigidbody->m_physicActor = &actor;
+	actor.AddRigidbody(rigidbody, m_isPlaying);
+}
+
+PhysicActor& PhysicManager::FindOrCreateActor(Entity& owningEntity)
+{
+	for (auto& actor : m_physicActors)
+	{
+		if (actor->m_owner == &owningEntity)
+			return *actor;
+	}
+
+	m_physicActors.push_back(new PhysicActor());
+	PhysicActor& newActor = *m_physicActors.back();
+	newActor.m_owner = &owningEntity;
+
+	if (m_isPlaying)
+		newActor.CreatePxActor();
+
+	// Le PhysicActor s'enregistre dans la PhysicScene de la Cell de son entité
+	newActor.m_owner->m_cell->AddEntityToPhysicScene(newActor.m_owner);
+
+	return newActor;
+}
+```
+
+Lorsque le jeu est lancé, le Physic Manager crée un pxActor pour chaque PhysicActor puis une pxScene pour chaque PhysicScene.
 ```c++
 void PhysicManager::Launch()
 {
@@ -61,7 +94,9 @@ void PhysicManager::Stop()
 }
 ```
 
-Ces pxActor sont ensuite liés aux pxScene selon à quelle Cell appartient leur entité lors de la création des pxScene.
+Il y a donc une correspondance :  
+Cell -> PhysicScene -> pxScene, la PhysicScene étant l'interface entre la Cell et la pxScene
+Entité -> PhysicActor -> pxActor, permettant que seul les entités ayant des Behaviour de physique  soit géré par le Physic Manager.
 
 Les Behaviour physique sont ainsi la seul chose avec laquelle l'utilisateur doit intéragir.
 
