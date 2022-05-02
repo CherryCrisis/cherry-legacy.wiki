@@ -23,7 +23,7 @@ Table of contents
 [Architecture](architecture)  
 [Librairies externes](Librairies externes)  
 
-<font size="6"> taste your limits </font>
+<font size="1"> taste your limits </font>
 
 </style>
 <p align="center">
