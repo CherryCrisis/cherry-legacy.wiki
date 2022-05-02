@@ -3,7 +3,8 @@ Table of contents
 [Summary](home)
 
 **Documentation:**
-[Rendering](rendering)
+[Rendering](rendering) 
+
 
 **Management:**
 
