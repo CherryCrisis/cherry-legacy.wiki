@@ -12,22 +12,39 @@ Un context contient des Actions qui peuvent être soit des clés simples, soit d
 Les Inputs du jeu sont customisables dans les Project Settings pour y ajouter des Actions.
 Plusieurs méthodes permettent d'utiliser les actions et les inputs :
 ```c++
-bool GetKey(Keycode key);                // Retourne true si la Key est maintenue
-bool GetKeyDown(Keycode key);            // Retourne true si la Key est appuyée
-bool GetKeyUp(Keycode key);              // Retourne true si la Key est relachée
+// Retourne true si la Key est maintenue
+bool GetKey(Keycode key);
+
+// Retourne true si la Key est appuyée
+bool GetKeyDown(Keycode key);
+
+// Retourne true si la Key est relachée
+bool GetKeyUp(Keycode key);
+
+
+// Retourne true si l'action est maintenue
+bool GetKey(const char* keyName);
+
+// Retourne true si l'action est appuyée
+bool GetKeyDown(const char* keyName);
+
+// Retourne true si l'action est relachée
+bool GetKeyUp(const char* keyName);
+
+// Retourne la valeur de l'action entre -1 et 1
+float GetAxis(const char* axisName);
 	
-bool GetKey(const char* keyName);        // Retourne true si l'action est maintenue
-bool GetKeyDown(const char* keyName);    // Retourne true si l'action est appuyée
-bool GetKeyUp(const char* keyName);      // Retourne true si l'action est relachée
-	
-float GetAxis(const char* axisName);     // Retourne la valeur de l'action entre -1 et 1
-	
-CCMaths::Vector2 GetMouseWheel();        // Retourne le delta de la Wheel, seul l'axe Y est utilisé sur les souris standard.
-CCMaths::Vector2 GetMousePos();          // Retourne la position actuelle de la souris (par rapport à la position d'origine au lancement)
-CCMaths::Vector2 GetMouseDelta();        // Retourne le delta de position de la souris (par rapport à la position de la frame précédente)
+// Retourne le delta de la Wheel, seul l'axe Y est utilisé sur les souris standard.
+CCMaths::Vector2 GetMouseWheel();
+
+// Retourne la position actuelle de la souris (par rapport à la position d'origine au lancement).
+CCMaths::Vector2 GetMousePos();
+
+// Retourne le delta de position de la souris (par rapport à la position de la frame précédente).
+CCMaths::Vector2 GetMouseDelta();
 ```
 
 ## A venir:
-Bind des fonctions sur les actions pour qu'elles soient appelé automatiquement lorsque l'action est utilisée.
+Bind des fonctions sur les actions pour qu'elles soient appelées automatiquement lorsque l'action est utilisée.
 
 ## References :
