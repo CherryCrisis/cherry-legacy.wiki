@@ -1,9 +1,6 @@
 ***Cherry Crisis*** 🍒
 ---
 
-<img src="https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif" alt="drawing" width="200"/>
-
-
 Table of contents 
 ---
 [Summary](home)
@@ -24,3 +21,7 @@ Table of contents
 [Management](management)  
 [Architecture](architecture)  
 [Librairies externes](Librairies externes)  
+
+<p align="center">
+<img src="https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif" alt="drawing" width="300"/>
+</p>
