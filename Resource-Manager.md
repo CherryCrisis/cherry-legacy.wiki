@@ -53,7 +53,7 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
    ```
    Exemple d'une class resource :
    ```c++
-        class MyResource : public Resource<MyResource >
+        class MyResource : public Resource<MyResource>
 	{
 		... 
 		MyResource(const char* filepath) : Resource(filepath) {}
@@ -101,6 +101,7 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 		//Créer la ressource avec AddResourceRef()
 		//Ajoute la fonction AddResourceWithCallback(...) dans la threadpool
 		//args : ce sont les argument de la fonction static Load(shared_ptr<T>, ...) de la resource
+		//callback correspond a la fonction qui sera appelé par l'event OnLoaded
 		template<class T, typename... Args>
 		std::shared<T> AddResourceMultiThreads(const char* filepath, bool verifIsExist,
 			std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
@@ -151,7 +152,6 @@ méthodes.
 
 - AddResourceMultiThreads :
     ```c++
-    //callback correspond a la fonction qui sera appelé par l'event OnLoaded
     template<class T, typename... Args>
     void AddResourceMultiThreads(const char* filepath, bool verifIsExist,
 	std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
@@ -175,5 +175,45 @@ méthodes.
 		void Reload();
 		...
 	};
+   ```
 
+## Exemple d'utilisation :
+
+
+   ```c++
+	int main()
+	{
+		ResourceManager* resourceManager = ResourceManager::GetInstance();
+	
+		std::shared_ptr<Model> model = resourceManager->AddResource<Model>("Assets/model.obj", true);
+	}
+
+   ```
+   ```c++
+	void OnModelLoaded(std::shared_ptr<Model> model)
+	{
+		...
+	}
+
+	void Start()
+	{
+		ResourceManager* resourceManager = ResourceManager::GetInstance();
+	
+		auto callback = CCCallback::BindCallback(&OnModelLoaded);
+		std::shared_ptr<Model> model = resourceManager->AddResourceMultiThreads<Model>("Assets/model.obj", true, callback);
+	}
+   ```
+   ```c++
+	void Update()
+	{
+		ResourceManager* resourceManager = ResourceManager::GetInstance();
+	
+		if (std::shared_ptr<Model> model = resourceManager->GetResource<Model>("Assets/model.obj"))
+		{
+			if (model->GetResourceState() == EResourceState::LOADED)
+			{
+				DrawModel(model);
+			}
+		}
+	}
    ```
