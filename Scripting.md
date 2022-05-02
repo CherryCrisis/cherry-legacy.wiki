@@ -14,7 +14,7 @@ Le système de scripting [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/) e
 
 ## Fonctionnement :
 ### *Description principale:* <a name="main-desc"></a>  
-Grâce à [mono](https://www.mono-project.com/) et un à wrapper C++ fait-maison, le moteur peut interpréter n'importe quel script C# tant qu'il sait comment interagir avec celui-ci.  
+Grâce à [mono](https://www.mono-project.com/) et un à wrapper C++ fait-maison, le moteur peut interpréter n'importe quel script [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/) tant qu'il sait comment interagir avec celui-ci.  
 Grâce à [SWIG](https://www.swig.org/), le développeur moteur peut facilement interfacer ses classes et ses fonctions C++, afin de pouvoir les utiliser en [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/).  
 A partir de là, les scripts utilisateurs peuvent interagir directement avec la scène courante ainsi que ses entités et inversement.
 
