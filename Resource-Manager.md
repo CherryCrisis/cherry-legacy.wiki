@@ -1,8 +1,16 @@
 ## Présentation : 
 Le resource manager sert à gérer toutes les ressources du projet. On peut facilement ajouter de nouveaux type de ressources, le resource manager va les gérer automatiquement. Les ressources peuvent aussi être gérer en [multithread](Threadpool) avec un [système de callback](Event System) qui va être appelé lorsque la ressource à fini d'être chargé.
 ## Sommaire :
-## Fonctionnement :
-- Resource :
+* [Fonctionnement](#fonctionnement)
+  * [Resource](#resource)
+  * [Resource Manager](#resource-manager)
+* [Utilisation](#utilisation)
+  * [Charger une ressource](#méthodes)
+  * [Création d'une class ressource](#class-resource)
+* [Exemple d'utilisation](#exemple)
+
+## Fonctionnement : <a name="fonctionnement"></a>
+### *Resource:* <a name="resource"></a> 
    Les ressources (mesh, texture, shader, ...) sont dérivé d'une classe Resource<T> qui elle même est dérivé de AResource pour permettre une meilleurs gestion par le resource manager.
    Resource<T> posséde des events (OnLoaded, OnPreReloaded, OnReloaded, OnDeleted) auquel tout le monde peut s'abonner.
    
@@ -67,7 +75,7 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 	};
    ```
 
-- Resource Manager :  
+### *Resource Manager :* <a name="resource-manager"></a>  
     Lorsque l'on va vouloir rajouter une ressource celle-ci va être stocké en fonction de son type pour une meilleurs optimisation et eviter les casts.  
  On peut donc avec le resource manager : charger, décharger, recharger, renommer une resource.
 
@@ -127,9 +135,10 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 	};
    ```
    
-## Utilisation :
+## Utilisation : <a name="utilisation"></a>  
 
-### Il y a trois méthodes différentes pour créer/charger une resource :
+### *Charger une ressource :* <a name="methodes"></a>  
+Il y a trois méthodes pour charger une ressource.
 
 - AddResourceRef : 
 
@@ -158,7 +167,7 @@ méthodes.
     ```
     Cette méthode créer la ressource et la charge en multithread lorsque la ressource est charger l'event OnLoaded est appelé par le ressource manager sur la thread principale
 
-### Création d'un nouveau type de ressource :
+### *Création d'une class Ressource :* <a name="class-resource"></a> 
 
    ```c++
 	class MyResource : public Resource<MyResource >
@@ -175,7 +184,7 @@ méthodes.
 	};
    ```
 
-## Exemple d'utilisation :
+## Exemple d'utilisation : <a name="exemple"></a> 
 
 
    ```c++
