@@ -4,7 +4,7 @@ Table of contents
 
 **Documentation:**  
 [Norme](Norme)  
-[Rendering](rendering) 
+[Rendering](rendering)  
 [Resource Manager](Resource Manager)  
 [Input Manager](Input Manager)  
 [Physic Manager](Physic Manager)
