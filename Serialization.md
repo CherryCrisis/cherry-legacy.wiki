@@ -3,12 +3,30 @@ La __Serialization__ est un terme qui définit le passage de la *data* (variable
 ## Sommaire :
 
 ## Fonctionnement :
-La librairie [YAML-CPP](https://github.com/jbeder/yaml-cpp) fournie une classe 'node', qui représente un réseau d'informations (variables templatisées). Cette classe peut etre envoyée dans un ofstream afin d'écrire ce réseau. Le moteur propose une classe __Serializer__ statique, qui wrapp la sauvegarde et chargement des différentes parties du moteur.
+La librairie [YAML-CPP](https://github.com/jbeder/yaml-cpp) fournie une classe 'node', qui représente un réseau d'informations (variables templatisées). Cette classe peut etre envoyée dans un ofstream afin d'écrire ce réseau. Le moteur propose une classe __Serializer__ statique, qui wrap la sauvegarde et chargement des différentes parties du moteur.
+
 ```c++
-private void Things(){}
+        // Save scene
+	static bool SerializeScene(Scene* scene, const char* filepath ="");
+	// Load scene
+	static bool UnserializeScene(std::shared_ptr<Scene> scene, const char* filepath="");
+
+	//Save editor user things 
+	static bool SerializeEditor(const char* filepath="");
+	//Load editor user things 
+	static bool UnserializeEditor(const char* filepath = "");
+
+
+	//Save game related info for build
+	static bool SerializeGame(const char* filepath);
+	//Load game related info for build
+	static bool UnserializeGame(const char* filepath);
 ```
+
 ## Utilisation :
 
 ## Exemple d'utilisation :
+
+##A venir :
 
 ## References :
