@@ -23,8 +23,6 @@ Table of contents
 [Architecture](architecture)  
 [Librairies externes](Librairies externes)  
 
-</style>
 <p align="center">
 <img src="https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif" alt="drawing" width="250"/>
-*taste your limits*
 </p>
