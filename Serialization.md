@@ -10,7 +10,7 @@ La __Serialization__ est un terme qui définit le passage de la *data* (variable
 * [References](#references)
 
 ## Fonctionnement :
-La librairie [YAML-CPP](https://github.com/jbeder/yaml-cpp) fournie une classe 'node', qui représente un réseau d'informations (variables templatisées). Cette classe peut etre envoyée dans un ofstream afin d'écrire ce réseau. Le moteur propose une classe __Serializer__ statique, qui wrap la sauvegarde et chargement des différentes parties du moteur. Ce réseau d'information est représenté dans les différentes classes sérialisées par des properties et des fields regroupées dans une classe Metadata. 
+La librairie [YAML-CPP](https://github.com/jbeder/yaml-cpp) fournie une classe 'node', qui représente un réseau d'informations (variables templatisées). Cette classe peut etre envoyée dans un ofstream afin d'écrire ce réseau. Le moteur propose une classe __Serializer__ statique, qui wrap la sauvegarde et chargement des différentes parties du moteur. Ce réseau d'information est représenté dans les différentes classes sérialisées par des *properties* et des *fields* regroupées dans une classe __Metadata__. 
 
 ### Serializer <a name="serializer"></a>  
 ---
@@ -47,7 +47,66 @@ std::unordered_map<std::string, CCProperty::IClearProperty*> m_properties;
 
 ## Exemple d'utilisation : <a name="exemple"></a>  
 ### Serializer <a name="serializer-usage"></a>  
+```c++
+ if (IM->GetKeyDown("Save"))
+    SceneManager::SaveCurrentScene();
+```
 ### Metadatas <a name="metadata-usage"></a>
-## A venir : <a name="coming-next"></a>  
+Référencement d'une variable en tant que propriété à serialiser 
 
+cpp:
+```c++
+void CapsuleCollider::PopulateMetadatas()
+{
+   m_metadatas.SetProperty("Enabled", &isEnabled);
+}
+
+```
+hpp:
+```c++
+using Vector3Property = CCProperty::ConstRefProperty<BoxCollider, CCMaths::Vector3>;
+
+Vector3Property editableScale{ this, &BoxCollider::SetScale, &BoxCollider::GetScale };
+```
+
+Déclaration d'un field 
+```c++
+void CameraComponent::PopulateMetadatas()
+{
+	m_metadatas.SetField<float>("aspect", m_camera.aspect);
+}
+```
+## Exemple de scène serialisée : <a name="serialized-scn"></a>  
+```yaml
+entities:
+  4245071128:
+    name: Light
+  1141188403:
+    name: Camera
+components:
+  1630027800:
+    type: LightComponent
+    ambient: 1.000000/1.000000/1.000000
+    diffuse: 1.000000/1.000000/1.000000
+    specular: 1.000000/1.000000/1.000000
+    attenuation: 1.000000/0.000000/0.000000
+    isPoint: true
+    m_owner: 4245071128
+  517230441:
+    type: Transform
+    m_owner: 1141188403
+    position: 0.000000/0.000000/0.000000
+    rotation: 0.000000/0.000000/0.000000
+    scale: 1.000000/1.000000/1.000000
+    parent: ~
+  977345729:
+    type: CameraComponent
+    aspect: 1.50622404
+    fovY: 1.04719758
+    near: 0.00999999978
+    far: 200
+    transform: ~
+    m_owner: 1141188403
+```
 ## References : <a name="references"></a>  
+- https://github.com/jbeder/yaml-cpp
