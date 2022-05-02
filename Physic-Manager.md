@@ -167,3 +167,7 @@ D'autres fonctions utiles tel que les raycasts seront également ajoutées.
 Le callback de ```CollisionStay``` sera sûrement retirée pour des raisons de performances lors de la communication C++/C#, l'option devra donc être implémenté directement par l'utilisateur dans ses scripts.
 
 ## References : <a name="references"></a>
+* https://github.com/NVIDIAGameWorks/PhysX
+* https://gameworksdocs.nvidia.com/PhysX/4.1/documentation/physxguide/Index.html
+
+[Haut-de-page](Physic Manager) - [Home](home)
