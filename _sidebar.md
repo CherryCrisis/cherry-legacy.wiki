@@ -6,7 +6,6 @@ Table of contents
 [Summary](home)
 
 **Documentation:**  
-[Norme](Norme)  
 [Rendering](rendering)  
 [Scripting](scripting)  
 [Resource Manager](Resource Manager)  
@@ -16,6 +15,7 @@ Table of contents
 
 
 **Management:**  
+[Norme](norme)
 [Management](management)  
 [Architecture](architecture)  
 [Librairies externes](Librairies externes)  
