@@ -1,5 +1,6 @@
 ## Presentation :
-Le système de scripting [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/) embarqué dans le moteur permet aux développeurs Gameplay de programmer leurs propres comportements d'entité. Ce système repose sur l'utilisation de [mono](https://www.mono-project.com/) et de [SWIG](https://www.swig.org/).
+Le système de scripting [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/) embarqué dans le moteur permet aux développeurs Gameplay de programmer leurs propres comportements d'entité. Ce système repose sur l'utilisation de [mono](https://www.mono-project.com/) et de [SWIG](https://www.swig.org/).  
+Le framework est en version [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472).
 
 ## Sommaire :
 * [Fonctionnement](#fonctionnement)
@@ -38,9 +39,14 @@ namespace CCScripting
 {
 	public class ExempleBehaviour : Behaviour
 	{
+
+		
 		public ExempleBehaviour(System.IntPtr cPtr, bool cMemoryOwn) : base(cPtr, cMemoryOwn)
 		{
 		}
+
+		void Awake 
+
 
 		// Ce champ sera afficher dans l'inspector
 		int fieldAAfficher = 6;
