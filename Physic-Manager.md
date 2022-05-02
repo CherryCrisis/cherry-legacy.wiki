@@ -15,7 +15,28 @@ Le Physic Manager fait le lien entre le moteur et la librairie.
 Afin de s'adapter au système de Cell, les physiques doivent être calculées relativement à chaque cell et aux entités qui s'y trouvent.  Le système de physique utilise donc le système de pxScene de PhysX permettant de séparer les composant physx de chaque entités et de séparer automatiquement les collisions.
 
 ### *Fonctionnent du Manager :* <a name="manager"></a> 
-L'utilisation de physX est caché derrière une interface afin que l'utilisateur n'est pas besoin d'interagir directement avec la librairie. Ainsi lorsqu'une Behaviour de physique est ajouté à une entité, elle s'enregistre automatiquement auprès de Physic Manager.  
+L'utilisation de physX est caché derrière une interface afin que l'utilisateur n'est pas besoin d'interagir directement avec la librairie. Ainsi lorsqu'une Behaviour de physique est ajouté à une entité, elle s'enregistre automatiquement auprès de Physic Manager créant un PhysicActor avec la fonction ```Register``` de son type.  
+Lorsqu'une Cell est ajouté, elle s'enregistre automatiquement créant une PhysicScene avec la fonction ```Register```.
+```c++
+class CCENGINE_API PhysicManager : public Singleton<PhysicManager>
+{
+private:
+	std::vector<PhysicActor*> m_physicActors;
+	std::vector<PhysicScene*> m_scenes;
+
+public:
+	void Register(Rigidbody* rigidbody);
+	void Register(Collider* collider);
+
+	void Unregister(Rigidbody* rigidbody);
+	void Unregister(Collider* collider);
+
+	void Register(Cell* cell);
+	void Unregister(Cell* cell);
+}
+```
+La suppression est également automatique avec la fonction ```Unregister```.
+
 Lorsque le jeu est lancé, le Physic Manager crée un actor physic (pxActor) par entité ayant enregistré au moins une Behaviour physique puis crée une pxScene par Cell enregistrée.
 ```c++
 void PhysicManager::Launch()
