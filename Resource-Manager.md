@@ -110,11 +110,14 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
    ```
    
 ## Utilisation :
-Il y a trois méthodes différente pour ajouter créer une resource :
+
+### Il y a trois méthodes différentes pour créer/charger une resource :
 
 - AddResourceRef : 
 
     ```c++
+    // Verifie si la ressource existe déjà (si verifIsExist == true)
+    // Créer la ressource
     template<class T>
     std::shared_ptr<T> AddResourceRef(const char* filepath, bool verifIsExist = true);
     ```
@@ -137,9 +140,25 @@ méthodes.
     void AddResourceMultiThreads(const char* filepath, bool verifIsExist,
 	std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
     ```
-    Cette méthode fait un AddResource mais en multithread. 
+    Cette méthode créer la ressource et la charge en multithread lorsque la ressource est charger l'event OnLoaded est appelé par le ressource manager sur la thread principale
    
+### Création d'un nouveau type de ressource :
 
+   ```c++
+	class MyResource : public Resource<MyResource >
+	{
+		... 
+		MyResource(const char* filepath) : Resource(filepath) {}
+		
+		//Cette fonction est appelé par le ressource manager lorsqu'il charge la ressource
+		static Load(std::shared_ptr<ResourceExemple> resource, ...);
+
+		void Delete() override;
+		void Reload();
+		...
+	};
+
+   ```
 
 
 ## References :
