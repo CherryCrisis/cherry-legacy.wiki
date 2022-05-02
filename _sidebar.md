@@ -1,7 +1,7 @@
 ***Cherry Crisis*** 🍒
 ---
 
-![Alt Text](https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif)
+<img src="https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif" alt="drawing" width="200"/>
 
 
 Table of contents 
