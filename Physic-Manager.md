@@ -66,36 +66,6 @@ Ces pxActor sont ensuite liés aux pxScene selon à quelle Cell appartient leur 
 Les Behaviour physique sont ainsi la seul chose avec laquelle l'utilisateur doit intéragir.
 
 ## Utilisation :
-Il y a trois méthodes différente :
-
-- AddResourceRef : 
-
-    ```c++
-    template<class T>
-    std::shared_ptr<T> AddResourceRef(const char* filepath, bool verifIsExist = true);
-    ```
-    On utilise cette méthode lorsque l'on veut seulement créer uneréférence de la ressource pour 
-la stocker dans le ressource manager, et grâce à ça on va soit pouvoir s'occuper de charger la 
-ressource manuellement ou la load plus tard par le resource manager avec les deux autres 
-méthodes.
-
-- AddResource :
-    ```c++
-    template<class T, typename... Args>
-    std::shared_ptr<T> AddResource(const char* filepath, bool verifIsExist, Args... args);
-    ```
-    Cette méthode est la plus souvent utilisé elle sert tout simple à créer la ressource et à la 
-   load.
-
-- AddResourceMultiThreads :
-    ```c++
-    template<class T, typename... Args>
-    void AddResourceMultiThreads(const char* filepath, bool verifIsExist,
-	std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
-    ```
-    Cette méthode fait un AddResource mais en multithread. 
-   
-
 
 
 ## References :
