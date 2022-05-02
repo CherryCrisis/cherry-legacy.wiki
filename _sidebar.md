@@ -1,1 +1,1 @@
-[Documenation](documentation)
+[Documentation](documentation)
