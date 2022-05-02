@@ -160,6 +160,8 @@ méthodes.
 
 ### Autres méthodes :
 
+- 
+
 ### Création d'un nouveau type de ressource :
 
    ```c++
@@ -181,7 +183,7 @@ méthodes.
 
 
    ```c++
-	int main()
+	void Foo()
 	{
 		ResourceManager* resourceManager = ResourceManager::GetInstance();
 	
@@ -190,29 +192,29 @@ méthodes.
 
    ```
    ```c++
-	void OnModelLoaded(std::shared_ptr<Model> model)
+	void Bar(std::shared_ptr<MyResource> myResource)
 	{
 		...
 	}
 
-	void Start()
+	void Foo()
 	{
 		ResourceManager* resourceManager = ResourceManager::GetInstance();
 	
-		auto callback = CCCallback::BindCallback(&OnModelLoaded);
-		std::shared_ptr<Model> model = resourceManager->AddResourceMultiThreads<Model>("Assets/model.obj", true, callback);
+		auto callback = CCCallback::BindCallback(&Bar);
+		std::shared_ptr<MyResource> myResource = resourceManager->AddResourceMultiThreads<Model>("Assets/MyResource.obj", true, callback);
 	}
    ```
    ```c++
-	void Update()
+	void Foo()
 	{
 		ResourceManager* resourceManager = ResourceManager::GetInstance();
 	
-		if (std::shared_ptr<Model> model = resourceManager->GetResource<Model>("Assets/model.obj"))
+		if (std::shared_ptr<MyResource> myResource = resourceManager->GetResource<MyResource>("Assets/model.obj"))
 		{
-			if (model->GetResourceState() == EResourceState::LOADED)
+			if (myResource->GetResourceState() == EResourceState::LOADED)
 			{
-				DrawModel(model);
+				Bar();
 			}
 		}
 	}
