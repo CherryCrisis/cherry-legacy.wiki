@@ -1,22 +1,15 @@
 ## Presentation : 
-L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans le jeu. On peut facilement ajouter de nouvelles actions soit en key unique soit en axes.
+L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans le jeu.
 ## Sommaire :
 ## Fonctionnement :
-Les Inputs sont séparés dans différents Input Contexts. Lorsqu'une touche est appuyée, elle renvoie un [callback](Event System) selon le context update actif. Cela permet pour une même touche d'avoir une utilisation différente selon le context dans lequel elle est utilisée, par exemple en editor ou in-game.
+Les Inputs sont séparés dans différents Input Contexts. Lorsqu'une touche est appuyée, elle renvoie un [callback](Event System) au le context à update. Cela permet pour une même touche d'avoir une utilisation différente selon le context dans lequel elle est utilisée, par exemple en editor ou in-game.
+Les contexts sont activés par scope :
+```c++ PushContext``` permet d'activer un context specifique jusqu'à l'appel de ```c++ PopContext```. Tous les appels a des Inputs durant ce scope se feront uniquement dans ce context.
 
+Un context contient des Actions qui peuvent être soit des clés simples, soit des Axes (Une key positive et une négative). Une actions peut avoir plusieurs clés ou axes:
 
-```c++
-std::map<std::type_index, std::unique_ptr<AResourcesContainer>> m_resources;
-```
-   
 ## Utilisation :
-Il y a trois méthodes différente :
-
-- AddResourceRef : 
-```c++
-template<class T>
-std::shared_ptr<T> AddResourceRef(const char* filepath, bool verifIsExist = true);
-```
-On utilise cette méthode lorsque l'on veut seulement créer une référence de la ressource pour la stocker dans le ressource manager, et grâce à ça on va soit pouvoir s'occuper de charger la ressource manuellement ou la load plus tard par le resource manager avec ces deux autres méthodes  :
+Les Inputs du jeu sont customisables dans les Project Settings pour y ajouter des Actions.
+Les actions peuvent être 
 
 ## References :
