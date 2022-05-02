@@ -17,6 +17,8 @@ Ses actions ont deux types :
 - inputs doubles sur un axe (```ActionAxes```)
 Chaque action peut avoir plusieurs inputs de son type.
 
+{{image.png}}
+
 ```c++
 struct InputContext
 {
