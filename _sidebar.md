@@ -1,4 +1,6 @@
-Table of contents *🍒*
+***Cherry Crisis*** 🍒
+
+Table of contents 
 ---
 [Summary](home)
 
