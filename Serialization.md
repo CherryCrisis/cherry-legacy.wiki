@@ -6,7 +6,7 @@ La __Serialization__ est un terme qui définit le passage de la *data* (variable
   * [Fonctionnement des modules](#modules)
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
-* [A venir](#A Venir)
+* [A venir](#coming-next)
 * [References](#references)
 
 ## Fonctionnement :
@@ -30,10 +30,10 @@ La librairie [YAML-CPP](https://github.com/jbeder/yaml-cpp) fournie une classe '
 	static bool UnserializeGame(const char* filepath);
 ```
 
-## Utilisation :
+## Utilisation : <a name="utilistation"></a>  
 
-## Exemple d'utilisation :
+## Exemple d'utilisation : <a name="exemple"></a>  
 
-## A venir :
+## A venir : <a name="coming-next"></a>  
 
-## References :
+## References : <a name="references"></a>  
