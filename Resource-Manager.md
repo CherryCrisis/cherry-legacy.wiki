@@ -2,7 +2,42 @@
 Le resource manager sert à gérer toutes les ressources du projet. On peut facilement ajouter de nouveaux type de ressources, le resource manager va les gérer automatiquement. Les ressources peuvent aussi être gérer en [multithread](Threadpool) avec un [système de callback](Event System) qui va être appelé lorsque la ressource à fini d'être chargé.
 ## Sommaire :
 ## Fonctionnement :
-Lorsque l'on va vouloir rajouter une ressource celle-ci va être stocké dans un des resources container correspondant au type de la ressource...
+- Resource :
+   Les ressources (mesh, texture, shader, ...) sont dérivé d'une classe Resource<T> qui elle même est dérivé de AResource pour permettre une meilleurs gestion par le resource manager.
+   Resource<T> posséde des events (OnLoaded, OnPreReloaded, OnReloaded, OnDeleted) auquel tout le monde peut s'abonner.
+   
+   ```c++
+   class CCENGINE_API AResource
+   {
+   protected:
+   	   std::atomic<EResourceState> m_resourceState;
+
+	   virtual void Delete() {};
+
+   public:
+	   std::filesystem::path m_filepath;
+
+	  AResource(const std::filesystem::path& filepath)
+		  : m_filepath(filepath)
+	  {
+		  m_resourceState.store(EResourceState::EMPTY);
+	}
+
+	virtual ~AResource() = default;
+
+	void SetFilepath(const char* filepath) { m_filepath = filepath; }
+	std::string GetFilepath() { return m_filepath.string(); }
+	std::filesystem::path* GetFilesystemPath() { return &m_filepath; }
+
+	EResourceState GetResourceState() { return m_resourceState.load(); }
+	void SetResourceState(EResourceState resourceState) { m_resourceState.store(resourceState); }
+
+
+};
+   ```
+
+- Resource Manager :  
+Lorsque l'on va vouloir rajouter une ressource celle-ci va être stocké dans un des resources container correspondant au type de la ressource.
 
 ```c++
 class CCENGINE_API ResourceManager : public Singleton<ResourceManager>
