@@ -8,6 +8,9 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
   * [Charger une ressource](#méthodes)
   * [Création d'une class ressource](#class-resource)
 * [Exemple d'utilisation](#exemple)
+  * [Charger une ressource](#chargement-ressource)
+  * [Charger une ressource en multithread](#chargement-ressource-multi)
+  * [Autre exemple](#autre-exemple)
 
 ## Fonctionnement : <a name="fonctionnement"></a>
 ### *Resource:* <a name="resource"></a> 
@@ -187,7 +190,7 @@ méthodes.
 
 ## Exemple d'utilisation : <a name="exemple"></a> 
 
-
+### *Charger une ressource :* <a name="chargement-ressource"></a> 
    ```c++
 	void Foo()
 	{
@@ -197,6 +200,8 @@ méthodes.
 	}
 
    ```
+
+### *Charger une ressource en multithread:* <a name="chargement-ressource-multi"></a> 
    ```c++
 	void Bar(std::shared_ptr<MyResource> myResource)
 	{
@@ -211,6 +216,8 @@ méthodes.
 		std::shared_ptr<MyResource> myResource = resourceManager->AddResourceMultiThreads<Model>("Assets/MyResource.obj", true, callback);
 	}
    ```
+
+### *Autre exemple :* <a name="autre-exemple"></a> 
    ```c++
 	void Foo()
 	{
