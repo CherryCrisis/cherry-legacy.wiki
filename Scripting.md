@@ -1,5 +1,5 @@
 ## Presentation :
-Le système de scripting C# embarqué dans le moteur permet aux développeurs Gameplay de programmer leurs propres comportements d'entité. Ce système repose sur l'utilisation de mono et de SWIG.
+Le système de scripting [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/) embarqué dans le moteur permet aux développeurs Gameplay de programmer leurs propres comportements d'entité. Ce système repose sur l'utilisation de [mono](https://www.mono-project.com/) et de [SWIG](https://www.swig.org/).
 
 ## Sommaire :
 * [Fonctionnement](#fonctionnement)
@@ -14,19 +14,19 @@ Le système de scripting C# embarqué dans le moteur permet aux développeurs Ga
 
 ## Fonctionnement :
 ### *Description principale:* <a name="main-desc"></a>  
-Grâce à mono et un à wrapper C++ fait-maison, le moteur peut interpréter n'importe quel script C# tant qu'il sait comment interagir avec celui-ci.  
-Grâce à SWIG, le développeur moteur peut facilement interfacer ses classes et ses fonctions C++, afin de pouvoir les utiliser en C#.  
+Grâce à [mono](https://www.mono-project.com/) et un à wrapper C++ fait-maison, le moteur peut interpréter n'importe quel script C# tant qu'il sait comment interagir avec celui-ci.  
+Grâce à [SWIG](https://www.swig.org/), le développeur moteur peut facilement interfacer ses classes et ses fonctions C++, afin de pouvoir les utiliser en [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/).  
 A partir de là, les scripts utilisateurs peuvent interagir directement avec la scène courante ainsi que ses entités et inversement.
 
 ### *Hot reload:* <a name="hotreload"></a> 
-Grâce au load dynamique de la librarie C#, il est facile de recharger le scripting à la volée, d'ajouter de nouvelles variables, de nouvelles fonctions ainsi que de changer directement le type des variables sérializer. Cela consiste à détruire la mémoire des assemblies C# et de recharger l'ensemble des données générer en C++ si un replicat existe.  
+Grâce au load dynamique de la librarie C#, il est facile de recharger le scripting à la volée, d'ajouter de nouvelles variables, de nouvelles fonctions ainsi que de changer directement le type des [variables sérializées](serialization). Cela consiste à détruire la mémoire des assemblies C# et de recharger l'ensemble des données générer en C++ si un replicat existe.  
 Certaines fonctions d'un script peuvent être directement appelées par celui-ci si celles-ci existent dans le moteur. Il s'agit des fonctions ``Awake``, ``Start``, ``Update``.
 
 ### *Serialization:* <a name="serialization"></a> 
-Grâce à un système de properties C++ entièrement fait-maison, les valeurs créées en C# peuvent être facilement sauvegarder. Lors d'une sauvegarde les fonctions mono pour obtenir les valeurs d'un script sont directement appelées. Idem pour le chargement. Pour le moment, l'entiereté des variables sont serialisées et affichées dans l'inspector.
+Grâce à un système de properties C++ entièrement fait-maison, les valeurs créées en C# peuvent être facilement sauvegarder. Lors d'une sauvegarde les fonctions [mono](https://www.mono-project.com/) pour obtenir les valeurs d'un script sont directement appelées. Idem pour le chargement. Pour le moment, l'entiereté des variables sont [serialisées](serialization) et affichées dans l'inspector.
 
 ### *Interactions entre objets:* <a name="interactions"></a>  
-A partir de petits tours dans la réflection C# il nous a été permis de développer des interactions entre scripts aisément. L'utilisateur peut facilement interagir avec un comportement que le propriétaire de son script a. Il suffit au développeur d'utiliser les fonctions ``GetComponent<T>``, ``AddComponent<T>``.
+A partir de petits tours dans la [reflexion C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/programming-guide/concepts/reflection) il nous a été permis de développer des interactions entre scripts aisément. L'utilisateur peut facilement interagir avec un comportement que le propriétaire de son script a. Il suffit au développeur d'utiliser les fonctions ``GetComponent<T>``, ``AddComponent<T>``.
 
 ## Utilisation :
 L'utilisateur peut créer un script a partir du moteur et le remplir depuis la solution C# créée lors de la création du projet.
@@ -60,6 +60,7 @@ namespace CCScripting
 Plus tard ce système permettra également de programmer [son propre pipeline de rendu](rendering), voir même ses propres matériaux. 
 
 ## References :
+* https://docs.microsoft.com/fr-fr/dotnet/csharp/
 * https://www.swig.org/
 * https://www.mono-project.com/docs/advanced/embedding/
 * http://docs.go-mono.com
