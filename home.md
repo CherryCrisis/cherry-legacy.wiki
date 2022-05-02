@@ -1,6 +1,6 @@
 ## Cherry Crisis - *Taste your limits* 🍒
 
-**Cherry Crisis** est un moteur de jeu perfectionné pour les jeux non-euclidiens.
+**Cherry Crisis** est un moteur de jeu perfectionné pour les jeux *non-euclidiens*.
 Vous trouverez sur ce wiki toute la documentation nécessaire à son utilisation, les références externes utilisées et les recherches effectuées pour la réalisation de ce dernier.
 
 Vous trouverez ici le lien de notre site web [CCWebsite](https://bmarin00.wixsite.com/cherrycrisis)
