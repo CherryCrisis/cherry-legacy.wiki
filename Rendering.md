@@ -8,7 +8,7 @@ Le système de rendu du moteur est un système complexe pouvant être customisab
 4. [A venir](#coming-next)
 5. [References](#references)
 
-## Fonctionnement :
+## Fonctionnement : <a name="fonctionnement"></a>
 Afin de s'adapter au système de Cell, le système de rendu doit pouvoir être local par rapport aux Cells. Afin d'être implémenté facilement, celui-ci repose en 2 grandes structures principales: Une structure de *rendering pipeline* et une structure de *renderpass*.
 
 Les renderpasses s'occupent de faire les appels graphiques fondamentaux d'une pass de rendu (draw d'une skybox, draw de l'ensemble des objets lit), elle s'occupe d'activer et paramétrer les graphical capabilities.  
@@ -65,10 +65,10 @@ Les pipelines de rendu et les passes de rendu écrivent dans le framebuffer, qui
 
 Côté Renderer, ils s'abonnent eux-mêmes aux pipelines qui se trouvent dans leur cell. Ceci se produit soit à leur création, à la création d'une portail, ou lors d'un changement de cell.
 
-## Utilisation :
+## Utilisation : <a name="utilisation"></a>
 Pour être utilisé, il faut fournir au système ses trois principaux ingrédients: une classe Renderer, une classe RenderPass (qui hérite de APostProcessRenderPass, de ARenderingRenderPass ou de ARenderPass en fonction du type de rendu voulu), cette RenderPass doit être implémentée dans un RenderingPipeline mis en place à côté. Après avoir mis en place ceci, l'utilisateur est libre de mettre en place le rendu qu'il souhaite.
 
-## Exemple d'utilisation :
+## Exemple d'utilisation : <a name="exemples"></a>
 Voici comment un ModelRenderer s'abonnent et se désabonnent à son pipeline courant (ce pipeline courant est fourni automatiquement lorsque l'objet est ajouté à une cell)
 ```c++
 void ModelRenderer::SubscribeToPipeline(ARenderingPipeline* pipeline)
@@ -102,7 +102,7 @@ BasicRPipeline::BasicRPipeline()
 }
 ```
 
-## A venir :
+## A venir : <a name="coming-next"></a>
 Plus tard, à partir du scripting C#, il sera possible de programmer en temps reel son propre systeme de rendu, ainsi que ses propres Renderers.
 
-## References :
+## References : <a name="references"></a>
