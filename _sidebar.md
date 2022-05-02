@@ -6,6 +6,7 @@ Table of contents
 [Norme](Norme)  
 [Rendering](rendering)   
 [Resource Manager](Resource Manager)
+[Input Manager](Input Manager)
 
 
 **Management:**  
