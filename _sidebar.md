@@ -1,9 +1,12 @@
 Table of contents
 ---
 [Summary](home)
-*Documentation:*
+
+**Documentation:**
 [Rendering](rendering)
-*Management*
+
+**Management:**
+
 [Management](management)
 [Architecture](architecture)
 [Librairies externes](Librairies externes)
