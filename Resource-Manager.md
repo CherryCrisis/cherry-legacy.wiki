@@ -79,11 +79,13 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 	
 		//Créer la ressource avec AddResourceRef()
 		//Load la ressource si elle ne l'est pas déjà
+		//args : ce sont les argument de la fonction static Load(shared_ptr<T>, ...) de la resource
 		template<class T, typename... Args>
 		std::shared_ptr<T> AddResource(const char* filepath, bool verifIsExist, Args... args);
 	
 		//Créer la ressource avec AddResourceRef()
 		//Ajoute la fonction AddResourceWithCallback(...) dans la threadpool
+		//args : ce sont les argument de la fonction static Load(shared_ptr<T>, ...) de la resource
 		template<class T, typename... Args>
 		std::shared<T> AddResourceMultiThreads(const char* filepath, bool verifIsExist,
 			std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
@@ -116,8 +118,6 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 - AddResourceRef : 
 
     ```c++
-    // Verifie si la ressource existe déjà (si verifIsExist == true)
-    // Créer la ressource
     template<class T>
     std::shared_ptr<T> AddResourceRef(const char* filepath, bool verifIsExist = true);
     ```
@@ -136,12 +136,15 @@ méthodes.
 
 - AddResourceMultiThreads :
     ```c++
+    //callback correspond a la fonction qui sera appelé par l'event OnLoaded
     template<class T, typename... Args>
     void AddResourceMultiThreads(const char* filepath, bool verifIsExist,
 	std::shared_ptr<CCCallback::ACallback<std::shared_ptr<T>>> callback, Args&&... args);
     ```
     Cette méthode créer la ressource et la charge en multithread lorsque la ressource est charger l'event OnLoaded est appelé par le ressource manager sur la thread principale
-   
+
+### Autres méthodes :
+
 ### Création d'un nouveau type de ressource :
 
    ```c++
@@ -159,6 +162,3 @@ méthodes.
 	};
 
    ```
-
-
-## References :
