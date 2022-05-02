@@ -215,3 +215,5 @@ méthodes.
 		}
 	}
    ```
+
+[Haut-de-page](rendering) - [Home](home)
