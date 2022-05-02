@@ -23,7 +23,9 @@ Table of contents
 [Architecture](architecture)  
 [Librairies externes](Librairies externes)  
 
-ᵗᵃˢᵗᵉ ʸᵒᵘʳ ˡⁱᵐⁱᵗˢ
+<font size="6"> taste your limits </font>
+
+</style>
 <p align="center">
 <img src="https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif" alt="drawing" width="250"/>
 </p>
