@@ -7,7 +7,7 @@ La threadpool permet d'effectuer des taches sur d'autres threads, elle est gén�
 * [References](#references)
 ## Fonctionnement :
 La threadpool posséde plusieurs thread qui vont exécuter les taches que l'utilisateur va envoyer.
-La threadpool peut aussi exécuter des taches en main thread pour faciliter le passage du multithread au main thread.
+La threadpool peut aussi exécuter des taches en main thread pour faciliter le passage du multithread au main thread, elle gère aussi les exceptions.
 
 ```c++
 enum class EChannelTask
@@ -29,7 +29,7 @@ class ThreadPool
 ## Utilisation :
 
 ```c++
-    //Créer une tache à partir de AFunction (équivalent de std::function)
+        //Créer une tache à partir de AFunction (équivalent de std::function)
 	//Mets la tache créée dans une des deux queue en fonction channelTask
 	void CreateTask(std::unique_ptr<CCFunction::AFunction>& function, EChannelTask channelTask);
 ```
