@@ -17,7 +17,7 @@ Ses actions ont deux types :
 - inputs doubles sur un axe (```ActionAxes```)
 Chaque action peut avoir plusieurs inputs de son type.
 
-{{image.png}}
+![InputManager](uploads/8b80e1249470c24962a1c2dfde5f9d18/InputManager.png)
 
 ```c++
 struct InputContext
