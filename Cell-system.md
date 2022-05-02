@@ -17,7 +17,7 @@ En passant par un affichage de portail, il est facile de partitionner une scène
 Les cellules correspondent à un groupe d'entités et de portails, les cellules n'ont pas de position, ni de rotation, ni de taille. 
 
 ### *Comportement lors d'un changement de cell:* <a name="cell-change"></a>  
-Lorsqu'un objet traverse un portail, il est déplacé dans la scène dans laquelle il renvoie. Les objets physiques changent de scène physique. Les Renderers et les Viewers s'abonnent aux objets de la cell auxquels ils peuvent s'abonner. D'autres callbacks au niveau des Behaviours sont appelés au même moment, afin de pouvoir track l'évolution du changement de cell depuis le scripting.  
+Lorsqu'un objet traverse un portail, il est déplacé dans la scène dans laquelle il renvoie. Les [objets physiques](Physic Manager) changent de [scène physique](Physic Manager). Les [Renderers](rendering) et les [Viewers](rendering) s'abonnent aux objets de la cell auxquels ils peuvent s'abonner. D'autres callbacks au niveau des Behaviours sont appelés au même moment, afin de pouvoir track l'évolution du changement de cell depuis le [scripting](scripting).  
 Un objet qui change de cellule peut appartenir à deux cellules à la fois s'il se trouve entre deux portails. Pour se faire, un objet ne se *retire jamais réellement* d'une cell, il rejoint une cellule, ou alors il l'a quitte. Si l'objet ne quitte jamais une cell, alors il lui appartient.
 
 ## Utilisation : <a name="utilisation"></a>
