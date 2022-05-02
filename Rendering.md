@@ -68,7 +68,7 @@ Côté Renderer, ils s'abonnent eux-mêmes aux pipelines qui se trouvent dans le
 ## Utilisation : <a name="utilisation"></a>
 Pour être utilisé, il faut fournir au système ses trois principaux ingrédients: une classe Renderer, une classe RenderPass (qui hérite de APostProcessRenderPass, de ARenderingRenderPass ou de ARenderPass en fonction du type de rendu voulu), cette RenderPass doit être implémentée dans un RenderingPipeline mis en place à côté. Après avoir mis en place ceci, l'utilisateur est libre de mettre en place le rendu qu'il souhaite.
 
-## Exemple d'utilisation : <a name="exemples"></a>
+## Exemple d'utilisation : <a name="exemple"></a>
 Voici comment un ModelRenderer s'abonnent et se désabonnent à son pipeline courant (ce pipeline courant est fourni automatiquement lorsque l'objet est ajouté à une cell)
 ```c++
 void ModelRenderer::SubscribeToPipeline(ARenderingPipeline* pipeline)
@@ -106,3 +106,6 @@ BasicRPipeline::BasicRPipeline()
 Plus tard, à partir du scripting C#, il sera possible de programmer en temps reel son propre systeme de rendu, ainsi que ses propres Renderers.
 
 ## References : <a name="references"></a>
+* https://docs.gl/
+
+[Haut-de-page](rendering) - [Home](home)
