@@ -1,12 +1,12 @@
 ## Presentation : 
 L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans le jeu.
 ## Sommaire :
-1. [Fonctionnement](#fonctionnement)
+* [Fonctionnement](#fonctionnement)
   * [Description principale](#main-desc)
   * [Fonctionnement du manager](#manager)
-2. [Utilisation](#utilisation)
-3. [Exemple d'utilisation](#exemple)
-4. [A venir](#coming-next)
+* [Utilisation](#utilisation)
+* [Exemple d'utilisation](#exemple)
+* [A venir](#coming-next)
 
 ## Fonctionnement :
 ### *Description principale:* <a name="main-desc"></a> 
