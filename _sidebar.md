@@ -4,9 +4,10 @@ Table of contents
 
 **Documentation:**  
 [Norme](Norme)  
-[Rendering](rendering)   
-[Resource Manager](Resource Manager)    
-[Input Manager](Input Manager)
+[Rendering](rendering) 
+[Resource Manager](Resource Manager)  
+[Input Manager](Input Manager)  
+[Physic Manager](Physic Manager)
 
 
 **Management:**  
