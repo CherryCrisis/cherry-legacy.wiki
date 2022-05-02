@@ -1,12 +1,56 @@
 ## Presentation :
-Le système de rendu du moteur est un système complexe pouvant être customisable facilement. Celui-ci repose principalement sur de l'*OOP* et de la templatisation de fonctions.
+Le système de rendu du moteur est un système complexe pouvant être customisable facilement. Celui-ci repose principalement sur de l'[OOP](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet) et de la templatisation de fonctions.
 
 ## Sommaire :
 
 
 ## Fonctionnement :
 Pour s'adapter au système de Cell, le système de rendu doit pouvoir être local par rapport aux Cells. Afin d'être implémenté facilement, celui-ci repose en 2 grandes structures principales: Une structure de *rendering pipeline* et une structure de *renderpass*.
-Les renderpasses s'occupent de faire les appels graphiques fondamentaux d'une pass de rendu (draw d'une skybox, draw de l'ensemble des objets lit), elle s'occupe d'activer et paramétrer les graphical capabilities. Les rendering pipelines se chargent, quant à eux, de lier les renderpasses ensemble (ex: entre les passes de lit et de bloom). Elles peuvent également être utilisées afin d'optimiser les calls *GPU*. Ces structures 
+Les renderpasses s'occupent de faire les appels graphiques fondamentaux d'une pass de rendu (draw d'une skybox, draw de l'ensemble des objets lit), elle s'occupe d'activer et paramétrer les graphical capabilities. Les rendering pipelines se chargent, quant à eux, de lier les renderpasses ensemble (ex: entre les passes de lit et de bloom). Elles peuvent également être utilisées afin d'optimiser les calls *GPU*. Ces structures doivent être utilisées par héritage, elles correspondent fondamentalement à ceci:
+
+```c++
+class ARenderPass
+{
+        // Programme généré automatiquement à la construction
+	std::shared_ptr<ShaderProgram> m_program;
+        
+        // Génération du programme en fonction des inputs
+	ARenderPass(const char* pipelineName, const char* vert, const char* frag);
+
+        // Abonnement des Renderers adaptés
+	template <typename RendererT>
+	bool Subscribe(RendererT* toGenerate);
+
+        // Désabonnement des Renderers déjà abonnés
+	template <typename RendererT>
+	void Unsubscribe(RendererT* toGenerate)m
+};
+
+class ARenderingPipeline
+{
+        // Ensemble des Passes déjà existantes
+	std::unordered_map<std::string, ARenderPass*> m_existingRenderpasses;
+
+	ARenderPass* GetRenderpass(const char* typeName);
+
+	template <class SubPipelineT>
+	constexpr SubPipelineT* GetSubpipeline();
+
+	template <class SubPipelineT>
+	constexpr SubPipelineT* LoadSubpipeline();
+
+	template <class SubPipelineT, class RendererT>
+	void SubscribeToPipeline(RendererT* renderer);
+
+	template <class SubPipelineT, class RendererT>
+	void UnsubscribeToPipeline(RendererT* renderer);
+
+	virtual void Execute(Framebuffer& frambuffer, Viewer* viewer) = 0;
+};
+
+Afin d'être le plus maléable possible et afin de fonctionner en harmonie avec le Cell system, les renderpasses fonctionnent grâce à un système d'abonnement. Les renderpasses et les renderers doivent être programmés en accord.
+Les renderpasses peuvent être vus comme des modules de rendu, ceci peuvent être utilisés dans différents pipelines de rendu, mais également hors d'un système de pipeline. 
+```
 
 ## Utilisation :
 ## References :
