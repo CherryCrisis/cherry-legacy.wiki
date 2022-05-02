@@ -7,7 +7,6 @@ L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans
 2. [Utilisation](#utilisation)
 3. [Exemple d'utilisation](#exemple)
 4. [A venir](#coming-next)
-5. [References](#references)
 
 ## Fonctionnement :
 ### *Description principale:* <a name="main-desc"></a> 
@@ -103,4 +102,4 @@ CCMaths::Vector2 GetMouseDelta();
 ## A venir:
 Bind des fonctions sur les actions pour qu'elles soient appelées automatiquement lorsque l'action est utilisée.
 
-## References :
+[Haut-de-page](Input Manager) - [Home](home)
