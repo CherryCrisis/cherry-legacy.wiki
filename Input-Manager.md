@@ -10,6 +10,7 @@ Un context contient des Actions qui peuvent être soit des clés simples, soit d
 
 ## Utilisation :
 Les Inputs du jeu sont customisables dans les Project Settings pour y ajouter des Actions.
-Les actions peuvent être 
+Plusieurs méthodes permettent d'utiliser les actions :
+```c++
 
 ## References :
