@@ -7,5 +7,5 @@ Voici la liste des librairies que nous avons choisis pour faire notre moteur :
 * STB Image : Chargement de textures
 * OpenAl, alut : Gestion des sons
 * Freetype : Chargement de police d'écriture
-* Swig : Scripting
+* mono, Swig : Scripting
 * yaml-cpp : Serialization
