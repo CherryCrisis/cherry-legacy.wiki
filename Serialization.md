@@ -27,6 +27,6 @@ La librairie [YAML-CPP](https://github.com/jbeder/yaml-cpp) fournie une classe '
 
 ## Exemple d'utilisation :
 
-##A venir :
+## A venir :
 
 ## References :
