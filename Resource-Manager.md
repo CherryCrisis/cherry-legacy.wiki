@@ -11,7 +11,7 @@ std::map<std::type_index, std::unique_ptr<AResourcesContainer>> m_resources;
 ## Utilisation :
 Il y a trois méthodes différente :
 
-### AddResourceRef
+- AddResourceRef : 
 ```c++
 template<class T>
 std::shared_ptr<T> AddResourceRef(const char* filepath, bool verifIsExist = true);
