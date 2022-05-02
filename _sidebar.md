@@ -14,7 +14,7 @@ Table of contents
 [Serialization](Serialization)
 
 
-**Management:**  
+**Organization:**  
 [Norme](norme)  
 [Management](management)  
 [Architecture](architecture)  
