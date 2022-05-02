@@ -4,7 +4,7 @@ Table of contents
 
 **Documentation:**  
 [Norme](Norme)  
-[Rendering](rendering) 
+[Rendering](rendering)   
 [Resource Manager](Resource Manager)
 
 
