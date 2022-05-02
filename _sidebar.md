@@ -15,7 +15,7 @@ Table of contents
 
 
 **Management:**  
-[Norme](norme)
+[Norme](norme)  
 [Management](management)  
 [Architecture](architecture)  
 [Librairies externes](Librairies externes)  
