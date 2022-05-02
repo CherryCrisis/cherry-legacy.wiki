@@ -98,9 +98,72 @@ Il y a donc une correspondance :
 Cell -> PhysicScene -> pxScene, la PhysicScene étant l'interface entre la Cell et la pxScene
 Entité -> PhysicActor -> pxActor, permettant que seul les entités ayant des Behaviour de physique  soit géré par le Physic Manager.
 
-Les Behaviour physique sont ainsi la seul chose avec laquelle l'utilisateur doit intéragir.
+Les callbacks de collision et de trigger sont également implémentés par PhysicActor par surcouche des fonctions PhysX :
+```c++
+void PhysicScene::onContact(const physx::PxContactPairHeader& pairHeader, const physx::PxContactPair* pairs, physx::PxU32 nbPairs)
+{
+	for (physx::PxU32 i = 0; i < nbPairs; i++)
+	{
+		const physx::PxContactPair& cp = pairs[i];
+			
+		PhysicActor* actor1 = reinterpret_cast<PhysicActor*>(pairHeader.actors[0]->userData);
+		PhysicActor* actor2 = reinterpret_cast<PhysicActor*>(pairHeader.actors[1]->userData);
 
-## Utilisation :
+		if (cp.events & physx::PxPairFlag::eNOTIFY_TOUCH_PERSISTS)
+		{
+			actor1->m_owner->OnCollisionStay(actor2->m_owner);
+			actor2->m_owner->OnCollisionStay(actor1->m_owner);
+			continue;
+		}
 
+		if (cp.events & physx::PxPairFlag::eNOTIFY_TOUCH_FOUND)
+		{
+			actor1->m_owner->OnCollisionEnter(actor2->m_owner);
+			actor2->m_owner->OnCollisionEnter(actor1->m_owner);
+			continue;
+		}
+		
+		if (cp.events & physx::PxPairFlag::eNOTIFY_TOUCH_LOST)
+		{
+			actor1->m_owner->OnCollisionExit(actor2->m_owner);
+			actor2->m_owner->OnCollisionExit(actor1->m_owner);
+		}
+	}
+}
+```
+Trois types de callbacks pour les collisions :
+- ```CollisionEnter``` au début du contact.
+- ```CollisionStay``` tant que le contact est maintenue.
+- ```CollisionExit``` à la fin du contact.
 
-## References :
+```c++
+void PhysicScene::onTrigger(physx::PxTriggerPair* pairs, physx::PxU32 count)
+{
+	for (physx::PxU32 i = 0; i < count; i++)
+	{
+		const physx::PxTriggerPair& cp = pairs[i];
+
+		PhysicActor* actor1 = reinterpret_cast<PhysicActor*>(pairs[i].triggerActor->userData);
+		PhysicActor* actor2 = reinterpret_cast<PhysicActor*>(pairs[i].otherActor->userData);
+
+		if (cp.status & physx::PxPairFlag::eNOTIFY_TOUCH_FOUND)
+			actor1->m_owner->OnTriggerEnter(actor2->m_owner);
+
+		if (cp.status & physx::PxPairFlag::eNOTIFY_TOUCH_LOST)
+			actor1->m_owner->OnTriggerExit(actor2->m_owner);
+	}
+}
+```
+Deux types de callbacks pour les triggers :
+- ```TriggerEnter``` au début du contact.
+- ```TriggerExit``` à la fin du contact.
+
+## Utilisation : <a name="utilisation"></a>
+Les Behaviours physiques sont ajoutables dans l'inspecteur des entités.
+
+## A venir : <a name="coming-next"></a>
+Plus tard, les appels des allbacks de collision pourront être fait directement depuis le scripting. Les callbacks enveront également le résultat complet de la collision (autre acteur, vecteurs d'incidence et de normal, etc...) au lieu de seulement l'autre entité.  
+D'autres fonctions utiles tel que les raycasts seront également ajoutées.  
+Le callback de ```CollisionStay``` sera sûrement retirée pour des raisons de performances lors de la communication C++/C#, l'option devra donc être implémenté directement par l'utilisateur dans ses scripts.
+
+## References : <a name="references"></a>
