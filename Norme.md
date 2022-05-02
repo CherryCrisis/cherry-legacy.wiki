@@ -2,4 +2,5 @@
 ## Sommaire :
 ## Fonctionnement :
 ## Utilisation :
+## Exemple d'utilisation :
 ## References :
