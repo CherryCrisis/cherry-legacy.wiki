@@ -2,7 +2,11 @@
 Le système de rendu du moteur est un système complexe pouvant être customisable facilement. Celui-ci repose principalement sur de l'[OOP](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet) et de la templatisation de fonctions.
 
 ## Sommaire :
-
+1. [Fonctionnement](#Fonctionnement)
+2. [Utilisation](#Utilisation)
+3. [Exemple d'utilisation](#Exemple d'utilisation)
+4. [A venir](#A venir)
+5. [References](#References)
 
 ## Fonctionnement :
 Afin de s'adapter au système de Cell, le système de rendu doit pouvoir être local par rapport aux Cells. Afin d'être implémenté facilement, celui-ci repose en 2 grandes structures principales: Une structure de *rendering pipeline* et une structure de *renderpass*.
