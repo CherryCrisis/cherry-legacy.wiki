@@ -61,6 +61,10 @@ Les pipelines de rendu et les passes de rendu écrivent dans le framebuffer, qui
 
 Côté Renderer, ils s'abonnent eux-mêmes aux pipelines qui se trouvent dans leur cell. Ceci se produit soit à leur création, à la création d'une portail, ou lors d'un changement de cell.
 
+## Utilisation :
+Pour être utilisé, il faut fournir au système ses trois principaux ingrédients: une classe Renderer, une classe RenderPass (qui hérite de APostProcessRenderPass, de ARenderingRenderPass ou de ARenderPass en fonction du type de rendu voulu), cette RenderPass doit être implémentée dans un RenderingPipeline mis en place à côté. Après avoir mis en place ceci, l'utilisateur est libre de mettre en place le rendu qu'il souhaite.
+
+## Exemple d'utilisation :
 Voici comment un ModelRenderer s'abonnent et se désabonnent à son pipeline courant (ce pipeline courant est fourni automatiquement lorsque l'objet est ajouté à une cell)
 ```c++
 void ModelRenderer::SubscribeToPipeline(ARenderingPipeline* pipeline)
@@ -78,5 +82,23 @@ void ModelRenderer::UnsubscribeToPipeline(ARenderingPipeline* pipeline)
 }
 ```
 
-## Utilisation :
+Et voici, comment le BasicRPipeline est mis en place:
+```c++
+BasicRPipeline::BasicRPipeline()
+{
+	m_portalPass = LoadSubpipeline<PortalRenderPass>();
+	m_shadowPass = LoadSubpipeline<ShadowRenderPass>();
+	m_basicPass = LoadSubpipeline<BasicRenderPass>();
+	m_skyboxPass = LoadSubpipeline<SkyboxRenderPass>();
+
+	m_bloomPass = LoadSubpipeline<BloomRenderPass>();
+	m_hdrPass = LoadSubpipeline<HDRRenderPass>();
+
+	m_postprocessPass = LoadSubpipeline<BasicPostProcessRenderPass>();
+}
+```
+
+## A venir :
+Plus tard, à partir Scripting C#, il sera possible de programmer en temps reel son propre systeme de rendu, ainsi que ses propres Renderers.
+
 ## References :
