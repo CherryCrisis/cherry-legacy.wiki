@@ -1,5 +1,5 @@
 Voici la liste des librairies que nous avons choisis pour faire notre moteur :
-* OpenGL Core : Rendering
+* OpenGL Core, glsl : Rendering
 * GLFW : Window
 * Dear ImGui : Interface utilisateur & Inputs
 * PhysX : Physique simulation
