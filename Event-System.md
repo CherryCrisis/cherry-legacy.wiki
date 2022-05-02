@@ -77,5 +77,3 @@ void Foo()
 	m_OnEvent.Unbind(&Bar);
 }
 ```
-
-## Reference :
