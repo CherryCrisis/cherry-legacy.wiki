@@ -39,14 +39,13 @@ namespace CCScripting
 {
 	public class ExempleBehaviour : Behaviour
 	{
-
+		FooBehaviour m_fooBehaviour = null;
 		
 		public ExempleBehaviour(System.IntPtr cPtr, bool cMemoryOwn) : base(cPtr, cMemoryOwn)
 		{
 		}
 
-		void Awake 
-
+		void Awake() => m_fooBehaviour = GetComponent<FooBehaviour>();
 
 		// Ce champ sera afficher dans l'inspector
 		int fieldAAfficher = 6;
@@ -57,6 +56,8 @@ namespace CCScripting
 		void Update()
                 {
             		Debug.Info(variableAAfficher);
+
+            		m_fooBehaviour?.Foo();
 		}
 	}
 }
