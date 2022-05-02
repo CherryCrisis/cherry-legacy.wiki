@@ -5,8 +5,12 @@ Le système de rendu du moteur est un système complexe pouvant être customisab
 
 
 ## Fonctionnement :
-Pour s'adapter au système de Cell, le système de rendu doit pouvoir être local par rapport aux Cells. Afin d'être implémenté facilement, celui-ci repose en 2 grandes structures principales: Une structure de *rendering pipeline* et une structure de *renderpass*.
-Les renderpasses s'occupent de faire les appels graphiques fondamentaux d'une pass de rendu (draw d'une skybox, draw de l'ensemble des objets lit), elle s'occupe d'activer et paramétrer les graphical capabilities. Les rendering pipelines se chargent, quant à eux, de lier les renderpasses ensemble (ex: entre les passes de lit et de bloom). Elles peuvent également être utilisées afin d'optimiser les calls *GPU*. Ces structures doivent être utilisées par héritage, elles correspondent fondamentalement à ceci:
+Afin de s'adapter au système de Cell, le système de rendu doit pouvoir être local par rapport aux Cells. Afin d'être implémenté facilement, celui-ci repose en 2 grandes structures principales: Une structure de *rendering pipeline* et une structure de *renderpass*.
+
+Les renderpasses s'occupent de faire les appels graphiques fondamentaux d'une pass de rendu (draw d'une skybox, draw de l'ensemble des objets lit), elle s'occupe d'activer et paramétrer les graphical capabilities.  
+Les rendering pipelines se chargent, quant à eux, de lier les renderpasses ensemble (ex: entre les passes de lit et de bloom). Elles peuvent également être utilisées afin d'optimiser les calls *GPU*.
+
+Ces structures doivent être utilisées par héritage, elles correspondent fondamentalement à ceci:
 
 ```c++
 class ARenderPass
@@ -47,9 +51,31 @@ class ARenderingPipeline
 
 	virtual void Execute(Framebuffer& frambuffer, Viewer* viewer) = 0;
 };
+```
 
 Afin d'être le plus maléable possible et afin de fonctionner en harmonie avec le Cell system, les renderpasses fonctionnent grâce à un système d'abonnement. Les renderpasses et les renderers doivent être programmés en accord.
-Les renderpasses peuvent être vus comme des modules de rendu, ceci peuvent être utilisés dans différents pipelines de rendu, mais également hors d'un système de pipeline. 
+
+Les renderpasses peuvent être interprétés comme des modules de rendu, celles-ci peuvent être utilisées dans différents pipelines de rendu, mais également hors d'un système de pipeline.
+
+Les pipelines de rendu et les passes de rendu écrivent dans le framebuffer, qui leur est entré en input, le rendu qu'ils produisent à partir des Renderers qui leur ont été fournis.
+
+Côté Renderer, ils s'abonnent eux-mêmes aux pipelines qui se trouvent dans leur cell. Ceci se produit soit à leur création, à la création d'une portail, ou lors d'un changement de cell.
+
+Voici comment un ModelRenderer s'abonnent et se désabonnent à son pipeline courant (ce pipeline courant est fourni automatiquement lorsque l'objet est ajouté à une cell)
+```c++
+void ModelRenderer::SubscribeToPipeline(ARenderingPipeline* pipeline)
+{
+	pipeline->SubscribeToPipeline<ShadowRenderPass>(this);
+	pipeline->SubscribeToPipeline<BasicRenderPass>(this);
+	pipeline->SubscribeToPipeline<PickingRenderPass>(this);
+}
+
+void ModelRenderer::UnsubscribeToPipeline(ARenderingPipeline* pipeline)
+{
+	pipeline->UnsubscribeToPipeline<ShadowRenderPass>(this);
+	pipeline->UnsubscribeToPipeline<BasicRenderPass>(this);
+	pipeline->UnsubscribeToPipeline<PickingRenderPass>(this);
+}
 ```
 
 ## Utilisation :
