@@ -4,7 +4,7 @@ Afin d'avoir un rendu répondant aux attentes d'un moteur non-euclidien, nous av
 ## Sommaire :
 * [Fonctionnement](#fonctionnement)
   * [Description principale](#main-desc)
-  * [Fonctionnement des modules](#modules)
+  * [Comportement lors d'un changement de cell](#cell-change)
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
@@ -12,16 +12,19 @@ Afin d'avoir un rendu répondant aux attentes d'un moteur non-euclidien, nous av
 
 ## Fonctionnement : <a name="fonctionnement"></a>
 ### *Description principale:* <a name="main-desc"></a>  
-Le cell système que nous avons développé repose sur une optimisation des premiers moteurs de jeu. Dessiner à l'écran uniquement les salles dont les entrées sont visibles. En passant par un affichage de portail, il est facile de partitionner une scène en cellules.
-Les cellules correspondent à un groupe d'entités et de portails, les cellules n'ont pas de position, ni de rotation et aucune taille. 
+Le cell système que nous avons développé repose sur une optimisation des premiers moteurs de jeu: Dessiner à l'écran uniquement les salles dont les entrées sont visibles.  
+En passant par un affichage de portail, il est facile de partitionner une scène en cellules.
+Les cellules correspondent à un groupe d'entités et de portails, les cellules n'ont pas de position, ni de rotation, ni de taille. 
 
-### *Fonctionnement des modules:* <a name="main-desc"></a>  
+### *Comportement lors d'un changement de cell:* <a name="cell-change"></a>  
+Lorsqu'un objet traverse un portail, il est déplacé dans la scène dans laquelle il renvoie. Les objets physiques changent de scène physique. Les Renderers et les Viewers s'abonnent aux objets de la cell auxquels ils peuvent s'abonner.  
+Un objet qui change de cellule peut appartenir à deux cellules à la fois s'il se trouve entre deux portails. Pour se faire, un objet ne se *retire jamais réellement* d'une cell, il rejoint une cellule, ou alors il l'a quitte. Si l'objet ne quitte jamais une cell, alors il lui appartient.
 
 ## Utilisation : <a name="utilisation"></a>
-
-## Exemple d'utilisation : <a name="exemple"></a>
+L'utilisateur peut créer une nouvelle cell et y ajouter déplacer objets. Créer des portails et les liés à la cell créer afin de le traverser et de changer de cell.
 
 ## A venir : <a name="coming-next"></a>
+[Sérialization](serialization) des cells créées depuis l'éditeur.
 
 ## References : <a name="references"></a>
 * https://docs.panda3d.org/1.10/python/programming/render-attributes/occlusion-culling/portal-culling
