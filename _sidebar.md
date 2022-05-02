@@ -23,5 +23,5 @@ Table of contents
 [Librairies externes](Librairies externes)  
 
 <p align="center">
-<img src="https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif" alt="drawing" width="300"/>
+<img src="https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif" alt="drawing" width="250"/>
 </p>
