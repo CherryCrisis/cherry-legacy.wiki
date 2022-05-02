@@ -51,6 +51,21 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 		...
 	};
    ```
+   Exemple d'une class resource :
+   ```c++
+        class MyResource : public Resource<MyResource >
+	{
+		... 
+		MyResource(const char* filepath) : Resource(filepath) {}
+		
+		//Cette fonction est appelé par le ressource manager lorsqu'il charge la ressource
+		static Load(std::shared_ptr<ResourceExemple> resource, ...);
+
+		void Delete() override;
+		void Reload();
+		...
+	};
+   ```
 
 - Resource Manager :  
     Lorsque l'on va vouloir rajouter une ressource celle-ci va être stocké en fonction de son type pour une meilleurs optimisation et eviter les casts.  
@@ -131,7 +146,7 @@ méthodes.
     template<class T, typename... Args>
     std::shared_ptr<T> AddResource(const char* filepath, bool verifIsExist, Args... args);
     ```
-    Cette méthode est la plus souvent utilisé elle sert tout simple à créer la ressource et à la 
+    Cette méthode est la plus souvent utilisé elle sert tout simplement à créer la ressource et à la 
    load.
 
 - AddResourceMultiThreads :
