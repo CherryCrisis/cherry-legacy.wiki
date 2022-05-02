@@ -1,7 +1,7 @@
 ***Cherry Crisis*** 🍒
 ---
 
-![Alt Text](https://tenor.com/view/kitty-cherry-catch-play-gif-5610511.gif)
+![Alt Text](https://tenor.com/view/red-cherry-juice-mouth-gif-11903991.gif)
 
 
 Table of contents 
