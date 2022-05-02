@@ -4,7 +4,7 @@ Le système de scripting C# embarqué dans le moteur permet aux développeurs Ga
 ## Sommaire :
 * [Fonctionnement](#fonctionnement)
   * [Description principale](#main-desc)
-  * [Hotreload](#hotreload)
+  * [Hot reload](#hotreload)
   * [Serialization](#serialization)
   * [Interactions entre objets](#interactions)
 * [Utilisation](#utilisation)
