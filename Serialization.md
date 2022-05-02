@@ -6,7 +6,7 @@ La __Serialization__ est un terme qui définit le passage de la *data* (variable
   * [Metadatas](#metadata)
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
-* [A venir](#coming-next)
+* [Scène Sérialisée](#serialized-scn)
 * [References](#references)
 
 ## Fonctionnement :
@@ -44,7 +44,7 @@ std::unordered_map<std::string, CCProperty::IClearProperty*> m_properties;
 	void SetProperty(const char* fieldName, CCProperty::IClearProperty* prop);
 ```
 ## Utilisation : <a name="utilistation"></a>  
-
+(cf. prochain chapitre)
 ## Exemple d'utilisation : <a name="exemple"></a>  
 ### Serializer <a name="serializer-usage"></a>  
 ```c++
