@@ -3,12 +3,15 @@ Le système de rendu du moteur est un système complexe pouvant être customisab
 
 ## Sommaire :
 1. [Fonctionnement](#fonctionnement)
+*  [Description principale](#main-desc)
+*  [Fonctionnement des modules](#modules)
 2. [Utilisation](#utilisation)
 3. [Exemple d'utilisation](#exemple)
 4. [A venir](#coming-next)
 5. [References](#references)
 
 ## Fonctionnement : <a name="fonctionnement"></a>
+***Description principale:*** <a name="main-desc"></a>
 Afin de s'adapter au système de Cell, le système de rendu doit pouvoir être local par rapport aux Cells. Afin d'être implémenté facilement, celui-ci repose en 2 grandes structures principales: Une structure de *rendering pipeline* et une structure de *renderpass*.
 
 Les renderpasses s'occupent de faire les appels graphiques fondamentaux d'une pass de rendu (draw d'une skybox, draw de l'ensemble des objets lit), elle s'occupe d'activer et paramétrer les graphical capabilities.  
@@ -57,6 +60,7 @@ class ARenderingPipeline
 };
 ```
 
+***Fonctionnement des modules:*** <a name="main-desc"></a>
 Afin d'être le plus maléable possible et afin de fonctionner en harmonie avec le Cell system, les renderpasses fonctionnent grâce à un système d'abonnement. Les renderpasses et les renderers doivent être programmés en accord.
 
 Les renderpasses peuvent être interprétés comme des modules de rendu, celles-ci peuvent être utilisées dans différents pipelines de rendu, mais également hors d'un système de pipeline.
