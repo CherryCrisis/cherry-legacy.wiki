@@ -63,7 +63,7 @@ Ordre de priorité:
 * Non-euclidean            ⏱️
 * Post process             ⏱️
 * Content browser          ✔️
-* PBR                      ⏱️ 
+* PBR                      ✔️ 
 * Animation                ❌
 * Shader scripting         ❌
 * Sound manager            ❌
