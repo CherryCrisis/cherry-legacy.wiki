@@ -139,7 +139,7 @@ public:
 	void Rename(const std::filesystem::path& filepath, const char* newFilepath);
 };
 ```
-## UML :
+## UML : <a name="uml"></a> 
 ![UML_resource_manager](uploads/f0d87e37de435e503bafdc6405c5ccc8/UML_resource_manager.jpg)
 ## Utilisation : <a name="utilisation"></a>  
 
