@@ -55,3 +55,5 @@ CCMaths::Vector2 mousebufferPos = { mousePos.x - (ImGui::GetWindowPos().x + buff
 Entity* e = Pickinger::GetEntity(mousebufferPos);
 ```
 ## References:<a name="references"></a>
+
+- http://www.opengl-tutorial.org/fr/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/
