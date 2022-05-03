@@ -2,6 +2,7 @@
 La threadpool permet d'effectuer des taches sur d'autres threads, elle est généralement utiliser pour charger des ressources en multithread.
 ## Sommaire :
 * [Fonctionnement](#fonctionnement)
+* [UML](#uml)
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
 * [References](#references)
@@ -26,6 +27,8 @@ class ThreadPool
 	void CreateTask(std::unique_ptr<CCFunction::AFunction>& function, EChannelTask channelTask);
 };
 ```
+## UML : <a name="uml"></a> 
+![UML_threadpool](uploads/e135930e0f65c1adb2a308fede1cb6d4/UML_threadpool.jpg)
 ## Utilisation :
 
 ```c++
