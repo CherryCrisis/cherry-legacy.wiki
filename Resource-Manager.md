@@ -4,6 +4,7 @@ Le resource manager sert à gérer toutes les ressources du projet. On peut faci
 * [Fonctionnement](#fonctionnement)
   * [Resource](#resource)
   * [Resource Manager](#resource-manager)
+* [UML](#uml)
 * [Utilisation](#utilisation)
   * [Charger une ressource](#méthodes)
   * [Création d'une class ressource](#class-resource)
@@ -138,7 +139,8 @@ public:
 	void Rename(const std::filesystem::path& filepath, const char* newFilepath);
 };
 ```
-   
+## UML :
+![UML_resource_manager](uploads/f0d87e37de435e503bafdc6405c5ccc8/UML_resource_manager.jpg)
 ## Utilisation : <a name="utilisation"></a>  
 
 ### *Charger une ressource :* <a name="methodes"></a>  
