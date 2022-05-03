@@ -5,6 +5,7 @@ Le système de rendu du moteur est un système complexe pouvant être customisab
 * [Fonctionnement](#fonctionnement)
   * [Description principale](#main-desc)
   * [Fonctionnement des modules](#modules)
+* [UML](#uml)
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
@@ -62,13 +63,16 @@ class ARenderingPipeline
 
 ### *Fonctionnement des modules:* <a name="main-desc"></a>  
 
-Afin d'être le plus maléable possible et afin de fonctionner en harmonie avec le [Cell system](cell system), les renderpasses fonctionnent grâce à un système d'abonnement. Les renderpasses et les renderers doivent être programmés en accord.
+Afin d'être le plus maléable possible et afin de fonctionner en harmonie avec le [Cell system](cell system), les renderpasses fonctionnent grâce à un système d'abonnement. Les renderpasses et les Renderers doivent être programmés en accord. Pour être compatible à plusieurs renderpasses, un Renderer peut implémenter un pointeur de classe *GPU* vide, permettant aux renderpasses auxquelles il se souscrit de stocker n'importe quelle information qu'il génère lui-même (ex: les VAOs, les EBOs).
 
 Les renderpasses peuvent être interprétés comme des modules de rendu, celles-ci peuvent être utilisées dans différents pipelines de rendu, mais également hors d'un système de pipeline.
 
 Les pipelines de rendu et les passes de rendu écrivent dans le framebuffer, qui leur est entré en input, le rendu qu'ils produisent à partir des Renderers qui leur ont été fournis.
 
 Côté Renderer, ils s'abonnent eux-mêmes aux pipelines qui se trouvent dans leur cell. Ceci se produit soit à leur création, à la création d'une portail, ou lors d'un changement de cell.
+
+## *UML :* <a name="uml"></a>  
+![Rendering](uploads/3e93149ab12767b9ab06b3b91b30cce5/Rendering.jpg)
 
 ## Utilisation : <a name="utilisation"></a>
 Pour être utilisé, il faut fournir au système ses trois principaux ingrédients: une classe Renderer, une classe RenderPass (qui hérite de APostProcessRenderPass, de ARenderingRenderPass ou de ARenderPass en fonction du type de rendu voulu), cette RenderPass doit être implémentée dans un RenderingPipeline mis en place à côté. Après avoir mis en place ceci, l'utilisateur est libre de mettre en place le rendu qu'il souhaite.
