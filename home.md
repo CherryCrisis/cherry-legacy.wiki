@@ -5,6 +5,8 @@ Vous trouverez sur ce wiki toute la documentation nécessaire à son utilisation
 
 Vous trouverez ici le lien de notre site web [CCWebsite](https://bmarin00.wixsite.com/cherrycrisis)
 
+* [Game Concept Document](Game Concept Document)
+
 ## Documentation:
   * [Cell system](cell system)  
   * [Rendering](rendering)  
