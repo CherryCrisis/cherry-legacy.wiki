@@ -16,8 +16,10 @@ Table of contents
 [Physic Manager](Physic Manager)  
 [Serialization](Serialization)  
 [Picking](Picking)  
-[Architecture](Architecture)  
+[Game Building](Game Building)  
 [Editor](Editor)  
+
+
 **Organization:**  
 [Norme](norme)  
 [Management](management)  
