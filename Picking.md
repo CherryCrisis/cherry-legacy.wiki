@@ -35,6 +35,8 @@ glReadPixels((int)x, (int)y, 1, 1, GL_RGB, GL_UNSIGNED_BYTE, data);
 ```
 ## Utilisation:<a name="utilisation"></a>
 Le picking est disponible à partir de la classe statique __Pickinger__.
+Il faut toutefois porter une attention a la place du framebuffer sur l'écran :
+Par exemple le rendu de scène de l'éditeur ne commence pas en (0,0), ce qui est le cas des coordonnées souris et un changement de référentiel doit être appliqué.
 ```c++
 class Pickinger 
 {
