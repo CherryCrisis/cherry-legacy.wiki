@@ -8,17 +8,14 @@ Pomme est une femme plongée dans un rêve où elle est confrontée à des monde
 
 ## Mondes, mécaniques et idées :
 - Egypte, désertique et aride (Benj) :
-   - Boutons activant des portails  
-
+   - Boutons activant des portails
 - Médiéval fantaisiste (Lancelot) :
    - Caisses physiques et plaques de pression
-   - Entrée dans une petite maison, ouverture sur un château  
-
+   - Entrée dans une petite maison, ouverture sur un château
 - Tropical hawaïen (Rems) :
-   - Système de timers activant les portails  
-
+   - Système de timers activant les portails
 - Cyberpunk japonais (Rayman) :
-   - agrou   
+   - agrou
 
 
  
