@@ -72,7 +72,7 @@ Les pipelines de rendu et les passes de rendu écrivent dans le framebuffer, qui
 Côté Renderer, ils s'abonnent eux-mêmes aux pipelines qui se trouvent dans leur cell. Ceci se produit soit à leur création, à la création d'une portail, ou lors d'un changement de cell.
 
 ## UML : <a name="uml"></a>  
-![Rendering](uploads/3e93149ab12767b9ab06b3b91b30cce5/Rendering.jpg)
+![Rendering](uploads/e1290b8a0f62172d455898ae719aeb5a/Rendering.jpg)
 
 ## Utilisation : <a name="utilisation"></a>
 Pour être utilisé, il faut fournir au système ses trois principaux ingrédients: une classe Renderer, une classe RenderPass (qui hérite de APostProcessRenderPass, de ARenderingRenderPass ou de ARenderPass en fonction du type de rendu voulu), cette RenderPass doit être implémentée dans un RenderingPipeline mis en place à côté. Après avoir mis en place ceci, l'utilisateur est libre de mettre en place le rendu qu'il souhaite.
