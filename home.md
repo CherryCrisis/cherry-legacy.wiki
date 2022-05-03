@@ -13,7 +13,10 @@ Vous trouverez ici le lien de notre site web [CCWebsite](https://bmarin00.wixsit
   * [Event System](Event System)  
   * [Input Manager](Input Manager)  
   * [Physic Manager](Physic Manager)  
-  * [Serialization](Serialization)
+  * [Serialization](Serialization)  
+  * [Picking](Serialization)  
+  * [Game Building](Game Building)  
+  * [Editor](Editor)  
 
 ## Organization:
   * [Norme](norme)  
