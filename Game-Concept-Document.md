@@ -9,7 +9,7 @@ Pomme est une femme plongée dans un rêve où elle est confrontée à des monde
 ## Mondes, mécaniques et idées :
 - Egypte, désertique et aride (Benj) :
    - Boutons activant des portails
-- Médiéval fantaisiste (Lancelot) :
+- Médiéval fantaisiste (Lanceleau) :
    - Caisses physiques et plaques de pression
    - Entrée dans une petite maison, ouverture sur un château
 - Tropical hawaïen (Rems) :
