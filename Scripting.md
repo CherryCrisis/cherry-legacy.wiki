@@ -8,6 +8,7 @@ Le framework est en version [.NET Framework 4.7.2](https://dotnet.microsoft.com/
   * [Hot reload](#hotreload)
   * [Serialization](#serialization)
   * [Interactions entre objets](#interactions)
+* [UML](#uml)
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
@@ -28,6 +29,9 @@ Grâce à un système de properties C++ entièrement fait-maison, les valeurs cr
 
 ### *Interactions entre objets:* <a name="interactions"></a>  
 A partir de petits tours dans la [reflexion C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/programming-guide/concepts/reflection) il nous a été permis de développer des interactions entre scripts aisément. L'utilisateur peut facilement interagir avec un comportement que le propriétaire de son script a. Il suffit au développeur d'utiliser les fonctions ``GetComponent<T>``, ``AddComponent<T>``.
+
+## UML :
+![Scripting](uploads/f9f93cb10051ccf582de7c4c0d38e714/Scripting.jpg)
 
 ## Utilisation :
 L'utilisateur peut créer un script a partir du moteur et le remplir depuis la solution C# créée lors de la création du projet.
