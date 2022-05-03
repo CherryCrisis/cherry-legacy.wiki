@@ -4,10 +4,10 @@ L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans
 * [Fonctionnement](#fonctionnement)
   * [Description principale](#main-desc)
   * [Fonctionnement du manager](#manager)
+* [UML](#uml)
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
-* [UML](#uml)
 
 ## Fonctionnement : <a name="fonctionnement"></a>
 ### *Description principale:* <a name="main-desc"></a> 
@@ -64,6 +64,9 @@ void InputManager::KeyCallback(GLFWwindow* window, int key, int scancode, int ac
 }
 ```
 
+## UML : <a name="uml"></a>
+![InputManager](uploads/b72c17fcfec3bef0b7e7253d1fe49a38/InputManager.png)
+
 ## Utilisation : <a name="utilisation"></a>
 Les Inputs du jeu sont customisables dans les Project Settings pour y ajouter des Actions.  
 Plusieurs méthodes permettent d'utiliser les actions et les inputs :
@@ -102,8 +105,5 @@ CCMaths::Vector2 GetMouseDelta();
 
 ## A venir : <a name="coming-next"></a>
 Bind des fonctions sur les actions pour qu'elles soient appelées automatiquement lorsque l'action est utilisée.
-
-## UML : <a name="uml"></a>
-![InputManager](uploads/b72c17fcfec3bef0b7e7253d1fe49a38/InputManager.png)
 
 [Haut-de-page](Input Manager) - [Home](home)
