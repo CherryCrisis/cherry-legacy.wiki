@@ -65,7 +65,7 @@ void InputManager::KeyCallback(GLFWwindow* window, int key, int scancode, int ac
 ```
 
 ## UML : <a name="uml"></a>
-![InputManager](uploads/b72c17fcfec3bef0b7e7253d1fe49a38/InputManager.png)
+![UML_input_manager](uploads/08e8643e485fa7c0a4b877df1b84a1c9/UML_input_manager.jpg)
 
 ## Utilisation : <a name="utilisation"></a>
 Les Inputs du jeu sont customisables dans les Project Settings pour y ajouter des Actions.  
