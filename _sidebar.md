@@ -5,6 +5,8 @@ Table of contents
 ---
 [Summary](home)
 
+[Game Concept Document](Game Concept Document)
+
 **Documentation:**  
 [Cell system](cell system)  
 [Rendering](rendering)  
