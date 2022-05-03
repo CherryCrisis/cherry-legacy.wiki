@@ -7,8 +7,9 @@ L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
+* [UML] (#uml)
 
-## Fonctionnement :
+## Fonctionnement : <a name="fonctionnement"></a>
 ### *Description principale:* <a name="main-desc"></a> 
 Les Inputs sont séparés dans différents Input Contexts.
 Ils peuvent soit être appelés sous forme d'inputs simples par leur Keycode (exemple : ```Keycode::SPACE``` pour la touche espace) soit sous formes d'actions nommées.  
@@ -16,8 +17,6 @@ Ses actions ont deux types :
 - inputs simples (```ActionButtons```)
 - inputs doubles sur un axe (```ActionAxes```)
 Chaque action peut avoir plusieurs inputs de son type.
-
-![InputContext](uploads/0e0dd88326e3745992a7885ada6bb5c7/InputContext.png)
 
 ```c++
 struct InputContext
@@ -65,7 +64,7 @@ void InputManager::KeyCallback(GLFWwindow* window, int key, int scancode, int ac
 }
 ```
 
-## Utilisation :
+## Utilisation : <a name="utilisation"></a>
 Les Inputs du jeu sont customisables dans les Project Settings pour y ajouter des Actions.  
 Plusieurs méthodes permettent d'utiliser les actions et les inputs :
 ```c++
@@ -101,7 +100,10 @@ CCMaths::Vector2 GetMousePos();
 CCMaths::Vector2 GetMouseDelta();
 ```
 
-## A venir:
+## A venir : <a name="coming-next"></a>
 Bind des fonctions sur les actions pour qu'elles soient appelées automatiquement lorsque l'action est utilisée.
+
+## UML : <a name="uml"></a>
+![InputManager](uploads/b72c17fcfec3bef0b7e7253d1fe49a38/InputManager.png)
 
 [Haut-de-page](Input Manager) - [Home](home)
