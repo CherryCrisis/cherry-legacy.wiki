@@ -6,3 +6,5 @@ Depuis la fenêtre Build disponible dans la Menubar de l'éditeur, l'utilisateur
 
 La build peut être personnalisée (nom du jeu, version, compagnie ou encore logo)
 depuis l'onglet generals des project settings.
+
+[Haut-de-page](rendering) - [Home](home)
