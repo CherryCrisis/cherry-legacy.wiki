@@ -49,10 +49,11 @@ ___
 ![Picking framebuffer](uploads/e31127db0e7144c72b480e8662017ec8/picking.PNG)
 
 ## Exemple d'utilisation:<a name="usage-example"></a>
-Le picking est très utile pour sélectionner un objet dans la scène 
+Internalement, nous utilisons le picking afin de sélectionner les objets dans la scène par le biais suivant : 
 ```c++
 CCMaths::Vector2 mousePos  = InputManager::GetInstance()->GetMousePos();
 ImVec2 bufferPos = ImGui::GetWindowContentRegionMin();
+// Changement de référentiel 
 CCMaths::Vector2 mousebufferPos = { mousePos.x - (ImGui::GetWindowPos().x + bufferPos.x), mousePos.y - (ImGui::GetWindowPos().y + bufferPos.y)};
 Entity* e = Pickinger::GetEntity(mousebufferPos);
 ```
