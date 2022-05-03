@@ -14,7 +14,7 @@ Le framework est en version [.NET Framework 4.7.2](https://dotnet.microsoft.com/
 * [A venir](#coming-next)
 * [References](#references)
 
-## Fonctionnement :
+## Fonctionnement : <a name="fonctionnement"></a>  
 ### *Description principale:* <a name="main-desc"></a>  
 Grâce à [mono](https://www.mono-project.com/) et un à wrapper C++ fait-maison, le moteur peut interpréter n'importe quel script [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/) tant qu'il sait comment interagir avec celui-ci.  
 Grâce à [SWIG](https://www.swig.org/), le développeur moteur peut facilement interfacer ses classes et ses fonctions C++, afin de pouvoir les utiliser en [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/).  
@@ -30,13 +30,13 @@ Grâce à un système de properties C++ entièrement fait-maison, les valeurs cr
 ### *Interactions entre objets:* <a name="interactions"></a>  
 A partir de petits tours dans la [reflexion C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/programming-guide/concepts/reflection) il nous a été permis de développer des interactions entre scripts aisément. L'utilisateur peut facilement interagir avec un comportement que le propriétaire de son script a. Il suffit au développeur d'utiliser les fonctions ``GetComponent<T>``, ``AddComponent<T>``.
 
-## UML :
+## UML : <a name="uml"></a>  
 ![Scripting](uploads/f9f93cb10051ccf582de7c4c0d38e714/Scripting.jpg)
 
-## Utilisation :
+## Utilisation : <a name="utilisation"></a>  
 L'utilisateur peut créer un script a partir du moteur et le remplir depuis la solution C# créée lors de la création du projet.
 
-## Exemple d'utilisation :
+## Exemple d'utilisation : <a name="exemple"></a>  
 Voici un script exemple qu'un utilisateur pourrait programmer.
 ```cs
 namespace CCScripting
@@ -67,10 +67,10 @@ namespace CCScripting
 }
 ```
 
-## A venir :
+## A venir : <a name="coming-next"></a>  
 Plus tard ce système permettra également de programmer [son propre pipeline de rendu](rendering), voir même ses propres matériaux. 
 
-## References :
+## References : <a name="references"></a>  
 * https://docs.microsoft.com/fr-fr/dotnet/csharp/
 * https://www.swig.org/
 * https://www.mono-project.com/docs/advanced/embedding/
