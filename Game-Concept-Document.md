@@ -4,7 +4,7 @@
 Aventure, puzzle, contemplatif
 
 ## Histoire :
-Pomme est une femme plongée dans un rêve où elle est confrontée à des mondes défiant les lois de la physique, tous aussi déjantés les uns que les autres. Elle va parcourir ces mondes en résolvant des énigmes et en essayant de trouver son chemin. 
+Pomme est une femme plongée dans un rêve où elle est confrontée à des mondes défiant les lois de la physique, tous aussi déjantés les uns que les autres. Accompagnée de Clide, sa conscience, elle va parcourir ces mondes en résolvant des énigmes et en essayant de trouver son chemin. Clide aidera Pomme dans son aventure en lui donnant des indices fasse aux problèmes les plus durs.
 
 ## Mondes, mécaniques et idées :
 - Egypte, désertique et aride (Benj) :
