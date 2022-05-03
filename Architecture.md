@@ -1,2 +1,1 @@
-# UML [(Lien)](https://app.diagrams.net/#G17HjPU5zPglp11YxI1-_KLp0VBFWdOrCK)
-...
+![Global_diagram](uploads/338047e0cec4d00346a8e48ded45abd0/Global_diagram.jpg)
