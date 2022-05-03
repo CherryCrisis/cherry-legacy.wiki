@@ -36,6 +36,8 @@ class Event
     void Reset();
 };
 ```
+## UML : <a name="uml"></a> 
+![UML_event](uploads/3ec51e64fccd98d254cbe55d69c80879/UML_event.jpg)
 ## Utilisation :
 
 ```c++
