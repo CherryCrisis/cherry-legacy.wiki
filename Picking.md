@@ -57,3 +57,5 @@ Entity* e = Pickinger::GetEntity(mousebufferPos);
 ## References:<a name="references"></a>
 
 - http://www.opengl-tutorial.org/fr/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/
+
+[Haut-de-page](rendering) - [Home](home)
