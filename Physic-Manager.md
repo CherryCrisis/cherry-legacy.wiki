@@ -158,6 +158,9 @@ Deux types de callbacks pour les triggers :
 - ```TriggerEnter``` au début du contact.
 - ```TriggerExit``` à la fin du contact.
 
+## UML : <a name="uml"></a>
+![UML_physic_manager](uploads/2bc86daeced3a5396b772187dcf36ba7/UML_physic_manager.jpg)
+
 ## Utilisation : <a name="utilisation"></a>
 Les Behaviours physiques sont ajoutables dans l'inspecteur des entités.
 
