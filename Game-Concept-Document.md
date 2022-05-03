@@ -1,4 +1,4 @@
-# ***Espaces d'Euclide***
+# ***Espace de Clide***
 
 ## Genre :
 Aventure, puzzle, contemplatif
@@ -15,7 +15,8 @@ Pomme est une femme plongée dans un rêve où elle est confrontée à des monde
 - Tropical hawaïen (Rems) :
    - Système de timers activant les portails
 - Cyberpunk japonais (Rayman) :
-   - agrou
+   - Chasse aux portails (rechercher les portails)
+   - Voiture qui traverse un portail et explose, si particule system
 
 
  
