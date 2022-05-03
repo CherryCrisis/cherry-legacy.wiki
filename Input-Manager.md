@@ -7,7 +7,7 @@ L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans
 * [Utilisation](#utilisation)
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
-* [UML] (#uml)
+* [UML](#uml)
 
 ## Fonctionnement : <a name="fonctionnement"></a>
 ### *Description principale:* <a name="main-desc"></a> 
