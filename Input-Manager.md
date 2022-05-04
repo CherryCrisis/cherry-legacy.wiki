@@ -14,7 +14,7 @@ L'input manager sert à gérer les inputs de l'utilisateur dans l'editor ou dans
 Les Inputs sont séparés dans différents Input Contexts.
 Ils peuvent soit être appelés sous forme d'inputs simples par leur Keycode (exemple : ```Keycode::SPACE``` pour la touche espace) soit sous formes d'actions nommées.  
 Ses actions ont deux types :
-- inputs simples (```ActionButtons```)
+- inputs simples (```ActionSingle```)
 - inputs doubles sur un axe (```ActionAxes```)
 Chaque action peut avoir plusieurs inputs de son type.
 
@@ -25,7 +25,7 @@ struct InputContext
 	std::vector<Keycode> m_framePressedKeys;
 
 	std::unordered_map<std::string, ActionAxes> m_axes;
-	std::unordered_map<std::string, ActionButtons> m_buttons;
+	std::unordered_map<std::string, ActionSingle> m_buttons;
 
 	CCMaths::Vector2 m_mouseWheel{};
 	CCMaths::Vector2 m_mouseDelta{};
