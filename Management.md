@@ -65,8 +65,7 @@ Ordre de priorité:
 * Content browser          ✔️
 * PBR                      ✔️ 
 * Animation                ❌
-* Shader scripting         ❌
-* Sound manager            ❌
+* Sound manager            ⏱️
 * Particle system          ❌
 * UI                       ❌
 * User accessibility       ⏱️
