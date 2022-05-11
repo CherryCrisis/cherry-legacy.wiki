@@ -46,7 +46,7 @@ Ordre de priorité:
 ---
 * Maths                    ✔️
 * PCH                      ✔️
-* Rendering system         ⏱️
+* Rendering system         ✔️
 * Editor viewport          ✔️
 * LIT                      ✔️
 * Resource Manager         ✔️
