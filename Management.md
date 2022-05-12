@@ -67,7 +67,7 @@ Ordre de priorité:
 * Animation                ❌
 * Sound manager            ⏱️
 * Particle system          ❌
-* UI                       ❌
+* UI                       ⏱️
 * User accessibility       ⏱️
 * HUB                      ⏱️
 * Profiling                ⏱️
