@@ -57,7 +57,7 @@ Ordre de priorité:
 * Serialization            ✔️
 * Hot reload               ✔️
 * Implémentation Editor/Game ✔️
-* PhysX                    ⏱️
+* PhysX                    ✔️
 * Event system             ✔️
 * Multithreading           ✔️
 * Non-euclidean            ⏱️
@@ -65,9 +65,9 @@ Ordre de priorité:
 * Content browser          ✔️
 * PBR                      ✔️ 
 * Animation                ❌
-* Sound manager            ⏱️
+* Sound manager            ✔️
 * Particle system          ❌
-* UI                       ⏱️
+* UI                       ✔️
 * User accessibility       ⏱️
 * HUB                      ⏱️
 * Profiling                ⏱️
