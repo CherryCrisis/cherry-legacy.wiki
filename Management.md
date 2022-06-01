@@ -60,7 +60,7 @@ Ordre de priorité:
 * PhysX                    ✔️
 * Event system             ✔️
 * Multithreading           ✔️
-* Non-euclidean            ⏱️
+* Non-euclidean            ✔️
 * Post process             ⏱️
 * Content browser          ✔️
 * PBR                      ✔️ 
@@ -69,5 +69,5 @@ Ordre de priorité:
 * Particle system          ❌
 * UI                       ✔️
 * User accessibility       ⏱️
-* HUB                      ⏱️
+* HUB                      ✔️
 * Profiling                ⏱️
