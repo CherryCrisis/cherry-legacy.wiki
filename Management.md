@@ -64,10 +64,10 @@ Ordre de priorité:
 * Post process             ⏱️
 * Content browser          ✔️
 * PBR                      ✔️ 
-* Animation                ❌
+* Animation                (Cutted)
 * Sound manager            ✔️
-* Particle system          ❌
+* Particle system          (Cutted)
 * UI                       ✔️
 * User accessibility       ⏱️
 * HUB                      ✔️
-* Profiling                ⏱️
+* Profiling                ✔️
