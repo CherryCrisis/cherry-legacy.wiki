@@ -3,6 +3,7 @@ Le système de scripting [C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/) e
 Le framework est en version [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472).
 
 ## Sommaire :
+* [Fichiers associés](#fichiers)
 * [Fonctionnement](#fonctionnement)
   * [Description principale](#main-desc)
   * [Hot reload](#hotreload)
@@ -13,6 +14,13 @@ Le framework est en version [.NET Framework 4.7.2](https://dotnet.microsoft.com/
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
 * [References](#references)
+
+## Fichiers associés: <a name="fichiers"></a>  
+* Interaces:
+   CherryEngine/*i
+* Source:
+   scripted_behaviour.hpp
+   csscriptingsystem.hpp
 
 ## Fonctionnement : <a name="fonctionnement"></a>  
 ### *Description principale:* <a name="main-desc"></a>  
