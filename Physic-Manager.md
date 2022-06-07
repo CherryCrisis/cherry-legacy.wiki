@@ -11,7 +11,12 @@ Le Physic Manager fait le lien entre le moteur et la librairie.
 * [A venir](#coming-next)
 * [References](#references)
 
-## Fichiers qssociés: <a name="fichiers"></a>
+## Fichiers associés: <a name="fichiers"></a>
+### *Source:* [CherryEngine\\src; CherryEngine\\include]
+* physic_manager.*   
+* physic_actor.*   
+* physic_scene.*   
+* collider.*   
 
 ## Fonctionnement : <a name="fonctionnement"></a>
 ### *Description principale:* <a name="main-desc"></a>  
