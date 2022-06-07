@@ -16,11 +16,13 @@ Le framework est en version [.NET Framework 4.7.2](https://dotnet.microsoft.com/
 * [References](#references)
 
 ## Fichiers associés: <a name="fichiers"></a>  
-* Interaces:
-   CherryEngine/*i
-* Source:
-   scripted_behaviour.hpp
-   csscriptingsystem.hpp
+### *Interfaces:* [CherryEngine\\interface]
+* *.i
+### *Source:* [CherryEngine\\src; CherryEngine\\include]
+* monowrapper.*   
+* scripted_behaviour.*   
+* csscripting_system.*   
+* csassembly.*   
 
 ## Fonctionnement : <a name="fonctionnement"></a>  
 ### *Description principale:* <a name="main-desc"></a>  
