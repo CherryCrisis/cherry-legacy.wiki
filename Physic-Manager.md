@@ -12,11 +12,18 @@ Le Physic Manager fait le lien entre le moteur et la librairie.
 * [References](#references)
 
 ## Fichiers associés: <a name="fichiers"></a>
-### *Source:* [CherryEngine\\src; CherryEngine\\include]
+### *Source CPP:* [CherryEngine\\src; CherryEngine\\include]
+Dans PhysX:
 * physic_manager.*   
 * physic_actor.*   
-* physic_scene.*   
-* collider.*   
+* physic_scene.*
+Dans Component:
+* collider.*
+* box_collider.*
+* capsule_collider.*
+* sphere_collider.*
+* rigidbody.*
+* character_controller.*
 
 ## Fonctionnement : <a name="fonctionnement"></a>
 ### *Description principale:* <a name="main-desc"></a>  
