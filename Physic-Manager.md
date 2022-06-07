@@ -2,6 +2,7 @@
 Le systeme physique du moteur est une implementation des bases de la librairie de Nvidia PhysX.  
 Le Physic Manager fait le lien entre le moteur et la librairie.
 ## Sommaire :
+* [Fichiers associés](#fichiers)
 * [Fonctionnement](#fonctionnement)
   * [Description principale](#main-desc)
   * [Fonctionnement du manager](#manager)
@@ -9,6 +10,8 @@ Le Physic Manager fait le lien entre le moteur et la librairie.
 * [Exemple d'utilisation](#exemple)
 * [A venir](#coming-next)
 * [References](#references)
+
+## Fichiers qssociés: <a name="fichiers"></a>
 
 ## Fonctionnement : <a name="fonctionnement"></a>
 ### *Description principale:* <a name="main-desc"></a>  
