@@ -13,11 +13,12 @@ Le Physic Manager fait le lien entre le moteur et la librairie.
 
 ## Fichiers associés: <a name="fichiers"></a>
 ### *Source CPP:* [CherryEngine\\src; CherryEngine\\include]
-Dans PhysX:
+(Filtre: [PhysX])
 * physic_manager.*   
 * physic_actor.*   
 * physic_scene.*
-Dans Component:
+
+(Filtre: [Component])
 * collider.*
 * box_collider.*
 * capsule_collider.*
