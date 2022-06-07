@@ -16,9 +16,9 @@ Le framework est en version [.NET Framework 4.7.2](https://dotnet.microsoft.com/
 * [References](#references)
 
 ## Fichiers associés: <a name="fichiers"></a>  
-### *Interfaces:* [CherryEngine\\interface]
+### *Interfaces SWIG:* [CherryEngine\\interface]
 * *.i
-### *Source:* [CherryEngine\\src; CherryEngine\\include]
+### *Source CPP:* [CherryEngine\\src; CherryEngine\\include]
 * monowrapper.*   
 * scripted_behaviour.*   
 * csscripting_system.*   
