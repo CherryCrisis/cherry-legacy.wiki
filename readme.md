@@ -20,7 +20,7 @@ WARNING: If Visual Studio shows an error message about .Net not being up to date
 Create a C# script in the AssetBrowser of the Engine's editor.
 
 For auto-detection of the script:\
-Make sure to close any instance of CherryScripting.sln\
+Make sure to close any instance of **CherryScripting.sln**\
 Double click to open it in the solution **CherryCrisis/x64/Sandbox/CherryScripting.sln** Visual Studio.
 
 Else add the script file manually from the Windows Explorer in the solution.
