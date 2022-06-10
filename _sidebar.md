@@ -3,7 +3,7 @@
 
 Table of contents 
 ---
-[Summary](home)
+[Summary](home)  
 [ReadMe](readme)
 
 [Game Concept Document](Game Concept Document)
