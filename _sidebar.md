@@ -4,6 +4,7 @@
 Table of contents 
 ---
 [Summary](home)
+[ReadMe](readme)
 
 [Game Concept Document](Game Concept Document)
 
