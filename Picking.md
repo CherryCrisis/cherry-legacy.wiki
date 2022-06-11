@@ -1,10 +1,18 @@
 ## Présentation:
 L'édition de scène est primordial dans la création d'un jeu. Le picking permet de sélectionner des entités de manière naïve en cliquant sur le rendu graphique d'un objet.
 ## Sommaire :
+* [Fichiers associés](#fichiers)
 * [Fonctionnement](#fonctionnement) 
 * [Utilisation](#utilisation)
 * [Exemple d'Utilisation](#usage-example)
 * [References](#references)
+
+## Fichiers associés: <a name="fichiers"></a>  
+### *Source CPP Engine:* [CherryEngine\\src\\panels; CherryEngine\\include\\panels]
+* Picking/pickinger.*   
+* Picking/picking_renderpass.*   
+### *Source CPP Editeur:* [CherryEditor\\src; CherryEngine\\include]
+* scene_displayer.cpp -> ligne 163   
 ## Fonctionnement:<a name="fonctionnement"></a>
 Le picking inclus dans le moteur marche par __passe de rendu__. Tout les objets sont rendus a l'écran avec un id converti en couleur. Une fois le framebuffer rendu, on peut connaitre l'objet rendu à une position (x,y) grâce à la couleur affichée, qui se traduit par l'id de l'objet en question.
 ```c++
