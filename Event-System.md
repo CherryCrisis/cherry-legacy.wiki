@@ -47,7 +47,7 @@ class Event
 };
 ```
 ## UML : <a name="uml"></a> 
-![UML_event](uploads/3ec51e64fccd98d254cbe55d69c80879/UML_event.jpg)
+![UML_event](UML_event.jpg)
 ## Utilisation :
 
 ```c++
@@ -90,4 +90,4 @@ void Foo()
 }
 ```
 
-[Haut-de-page](Physic Manager) - [Home](home)
+[Haut-de-page](Physic Manager) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)

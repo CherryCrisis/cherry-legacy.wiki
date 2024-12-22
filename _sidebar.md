@@ -3,30 +3,30 @@
 
 Table of contents 
 ---
-[Summary](home)  
-[ReadMe](readme)
+[Summary](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)  
+[ReadMe](Projects/Engine%20programming/CherryCrisis/Wiki/readme.md)
 
 [Game Concept Document](Game Concept Document)
 
 **Documentation:**  
 [Cell system](cell system)  
-[Rendering](rendering)  
-[Scripting](scripting)  
+[Rendering](Rendering.md)  
+[Scripting](Scripting.md)  
 [Resource Manager](Resource Manager)  
-[ThreadPool](ThreadPool)  
+[ThreadPool](ThreadPool.md)  
 [Event System](Event System)  
 [Input Manager](Input Manager)  
 [Physic Manager](Physic Manager)  
-[Serialization](Serialization)  
-[Picking](Picking)  
+[Serialization](Serialization.md)  
+[Picking](Picking.md)  
 [Game Building](Game Building)  
-[Editor](Editor)  
+[Editor](Editor.md)  
 
 
 **Organization:**  
-[Norme](norme)  
-[Management](management)  
-[Architecture](architecture)  
+[Norme](Norme.md)  
+[Management](Management.md)  
+[Architecture](Architecture.md)  
 [Librairies externes](Librairies externes)  
 
 <p align="center">

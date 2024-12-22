@@ -1,1 +1,1 @@
-![Global_diagram](uploads/338047e0cec4d00346a8e48ded45abd0/Global_diagram.jpg)
+![Global_diagram](Global_diagram.jpg)

@@ -33,4 +33,4 @@ Des notifications peuvent être très simplement appelées :
 ## Exemple d'utilisation:<a name="usage-example"></a>
 ## References:<a name="references"></a>    
 
-[Haut-de-page](rendering) - [Home](home)
+[Haut-de-page](Rendering.md) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)

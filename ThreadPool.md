@@ -28,7 +28,7 @@ class ThreadPool
 };
 ```
 ## UML : <a name="uml"></a> 
-![UML_threadpool](uploads/e135930e0f65c1adb2a308fede1cb6d4/UML_threadpool.jpg)
+![UML_threadpool](UML_threadpool.jpg)
 ## Utilisation :
 
 ```c++
@@ -53,4 +53,4 @@ void Foo()
 }
 ```
 
-[Haut-de-page](Physic Manager) - [Home](home)
+[Haut-de-page](Physic Manager) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)

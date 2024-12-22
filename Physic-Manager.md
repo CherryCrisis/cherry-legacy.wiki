@@ -175,7 +175,7 @@ Deux types de callbacks pour les triggers :
 - ```TriggerExit``` à la fin du contact.
 
 ## UML : <a name="uml"></a>
-![UML_physic_manager](uploads/2bc86daeced3a5396b772187dcf36ba7/UML_physic_manager.jpg)
+![UML_physic_manager](Projects/Engine%20programming/CherryCrisis/Wiki/uploads/2bc86daeced3a5396b772187dcf36ba7/UML_physic_manager.jpg)
 
 ## Utilisation : <a name="utilisation"></a>
 Les Behaviours physiques sont ajoutables dans l'inspecteur des entités.
@@ -189,4 +189,4 @@ Le callback de ```CollisionStay``` sera sûrement retirée pour des raisons de p
 * https://github.com/NVIDIAGameWorks/PhysX
 * https://gameworksdocs.nvidia.com/PhysX/4.1/documentation/physxguide/Index.html
 
-[Haut-de-page](Physic Manager) - [Home](home)
+[Haut-de-page](Physic Manager) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)

@@ -54,7 +54,7 @@ class Pickinger
 ```
 #### Picking framebuffer 
 ___
-![Picking framebuffer](uploads/e31127db0e7144c72b480e8662017ec8/picking.PNG)
+![Picking framebuffer](picking.PNG)
 
 ## Exemple d'utilisation:<a name="usage-example"></a>
 Internalement, nous utilisons le picking afin de sélectionner les objets dans la scène par le biais suivant : 
@@ -69,4 +69,4 @@ Entity* e = Pickinger::GetEntity(mousebufferPos);
 
 - http://www.opengl-tutorial.org/fr/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/
 
-[Haut-de-page](rendering) - [Home](home)
+[Haut-de-page](Rendering.md) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)

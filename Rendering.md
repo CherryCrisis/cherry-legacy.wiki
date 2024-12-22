@@ -72,7 +72,7 @@ Les pipelines de rendu et les passes de rendu écrivent dans le framebuffer, qui
 Côté Renderer, ils s'abonnent eux-mêmes aux pipelines qui se trouvent dans leur cell. Ceci se produit soit à leur création, à la création d'une portail, ou lors d'un changement de cell.
 
 ## UML : <a name="uml"></a>  
-![Rendering](uploads/2642a5389dff09218b5e6eca48041408/Rendering.jpg)
+![Rendering](Projects/Engine%20programming/CherryCrisis/Wiki/uploads/2642a5389dff09218b5e6eca48041408/Rendering.jpg)
 
 ## Utilisation : <a name="utilisation"></a>
 Pour être utilisé, il faut fournir au système ses trois principaux ingrédients: une classe Renderer, une classe RenderPass (qui hérite de APostProcessRenderPass, de ARenderingRenderPass ou de ARenderPass en fonction du type de rendu voulu), cette RenderPass doit être implémentée dans un RenderingPipeline mis en place à côté. Après avoir mis en place ceci, l'utilisateur est libre de mettre en place le rendu qu'il souhaite.
@@ -112,9 +112,9 @@ BasicRPipeline::BasicRPipeline()
 ```
 
 ## A venir : <a name="coming-next"></a>
-Plus tard, à partir du [scripting C#](Scripting), il sera possible de programmer en temps reel son propre systeme de rendu, ainsi que ses propres Renderers.
+Plus tard, à partir du [scripting C#](Scripting.md), il sera possible de programmer en temps reel son propre systeme de rendu, ainsi que ses propres Renderers.
 
 ## References : <a name="references"></a>
 * https://docs.gl/
 
-[Haut-de-page](rendering) - [Home](home)
+[Haut-de-page](Rendering.md) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)

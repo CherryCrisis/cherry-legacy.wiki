@@ -1,5 +1,5 @@
 ## Présentation : 
-Le resource manager sert à gérer toutes les ressources du projet. On peut facilement ajouter de nouveaux type de ressources, le resource manager va les gérer automatiquement. Les ressources peuvent aussi être gérer en [multithread](Threadpool) avec un [système de callback](Event System) qui va être appelé lorsque la ressource à fini d'être chargé.
+Le resource manager sert à gérer toutes les ressources du projet. On peut facilement ajouter de nouveaux type de ressources, le resource manager va les gérer automatiquement. Les ressources peuvent aussi être gérer en [multithread](ThreadPool.md) avec un [système de callback](Event System) qui va être appelé lorsque la ressource à fini d'être chargé.
 ## Sommaire :
 * [Fichiers associés](#fichiers)
 * [Fonctionnement](#fonctionnement)
@@ -148,7 +148,7 @@ public:
 };
 ```
 ## UML : <a name="uml"></a> 
-![UML_resource_manager](uploads/f0d87e37de435e503bafdc6405c5ccc8/UML_resource_manager.jpg)
+![UML_resource_manager](UML_resource_manager.jpg)
 ## Utilisation : <a name="utilisation"></a>  
 
 ### *Charger une ressource :* <a name="methodes"></a>  
@@ -243,4 +243,4 @@ méthodes.
 	}
    ```
 
-[Haut-de-page](rendering) - [Home](home)
+[Haut-de-page](Rendering.md) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)

@@ -65,7 +65,7 @@ void InputManager::KeyCallback(GLFWwindow* window, int key, int scancode, int ac
 ```
 
 ## UML : <a name="uml"></a>
-![UML_input_manager](uploads/08e8643e485fa7c0a4b877df1b84a1c9/UML_input_manager.jpg)
+![UML_input_manager](UML_input_manager.jpg)
 
 ## Utilisation : <a name="utilisation"></a>
 Les Inputs du jeu sont customisables dans les Project Settings pour y ajouter des Actions.  
@@ -106,4 +106,4 @@ CCMaths::Vector2 GetMouseDelta();
 ## A venir : <a name="coming-next"></a>
 Bind des fonctions sur les actions pour qu'elles soient appelées automatiquement lorsque l'action est utilisée.
 
-[Haut-de-page](Input Manager) - [Home](home)
+[Haut-de-page](Input Manager) - [Home](Projects/Engine%20programming/CherryCrisis/Wiki/home.md)
