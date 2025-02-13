@@ -32,12 +32,12 @@ Grâce à [SWIG](https://www.swig.org/), le développeur moteur peut facilement 
 A partir de là, les scripts utilisateurs peuvent interagir directement avec la scène courante ainsi que ses entités et inversement.
 
 ### *Hot reload:* <a name="hotreload"></a> 
-Grâce au load dynamique de la librarie C#, il est facile de recharger le scripting à la volée, d'ajouter de nouvelles variables, de nouvelles fonctions ainsi que de changer directement le type des [variables sérializées](Serialization.md). Cela consiste à détruire la mémoire des assemblies C# et de recharger l'ensemble des données générer en C++ si un replicat existe.  
+Grâce au load dynamique de la librarie C#, il est facile de recharger le scripting à la volée, d'ajouter de nouvelles variables, de nouvelles fonctions ainsi que de changer directement le type des [variables sérializées](Projects/Engine%20programming/CherryCrisis/Wiki/Serialization.md). Cela consiste à détruire la mémoire des assemblies C# et de recharger l'ensemble des données générer en C++ si un replicat existe.  
 Certaines fonctions d'un script peuvent être directement appelées par celui-ci si celles-ci existent dans le moteur. Il s'agit des fonctions ``Awake``, ``Start``, ``Update``.   
 Pour pouvoir mettre à jour la DLL, celle-ci ne doit pas être utilisée, hors le moteur doit pouvoir utiliser la DLL à tout moment. Le moteur doit alors créer une copie de l'assembly de son côté avant de pouvoir l'utiliser.
 
 ### *Serialization:* <a name="serialization"></a> 
-Grâce à un système de properties C++ entièrement fait-maison, les valeurs créées en C# peuvent être facilement sauvegarder. Lors d'une sauvegarde les fonctions [mono](https://www.mono-project.com/) pour obtenir les valeurs d'un script sont directement appelées. Idem pour le chargement. Pour le moment, l'entiereté des variables sont [serialisées](Serialization.md) et affichées dans l'inspector.
+Grâce à un système de properties C++ entièrement fait-maison, les valeurs créées en C# peuvent être facilement sauvegarder. Lors d'une sauvegarde les fonctions [mono](https://www.mono-project.com/) pour obtenir les valeurs d'un script sont directement appelées. Idem pour le chargement. Pour le moment, l'entiereté des variables sont [serialisées](Projects/Engine%20programming/CherryCrisis/Wiki/Serialization.md) et affichées dans l'inspector.
 
 ### *Interactions entre objets:* <a name="interactions"></a>  
 A partir de petits tours dans la [reflexion C#](https://docs.microsoft.com/fr-fr/dotnet/csharp/programming-guide/concepts/reflection) il nous a été permis de développer des interactions entre scripts aisément. L'utilisateur peut facilement interagir avec un comportement que le propriétaire de son script a. Il suffit au développeur d'utiliser les fonctions ``GetComponent<T>``, ``AddComponent<T>``.

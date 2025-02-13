@@ -18,7 +18,7 @@ En passant par un affichage de portail, il est facile de partitionner une scène
 Les cellules correspondent à un groupe d'entités et de portails, les cellules n'ont pas de position, ni de rotation, ni de taille. 
 
 ### *Comportement lors d'un changement de cell:* <a name="cell-change"></a>  
-Lorsqu'un objet traverse un portail, il est déplacé dans la scène dans laquelle il renvoie. Les [objets physiques](Physic Manager) changent de [scène physique](Physic Manager). Les [Renderers](Rendering.md) et les [Viewers](Rendering.md) s'abonnent aux objets de la cell auxquels ils peuvent s'abonner. D'autres callbacks au niveau des Behaviours sont appelés au même moment, afin de pouvoir track l'évolution du changement de cell depuis le [Scripting](Scripting.md).  
+Lorsqu'un objet traverse un portail, il est déplacé dans la scène dans laquelle il renvoie. Les [objets physiques](Physic Manager) changent de [scène physique](Physic Manager). Les [Renderers](Rendering.md) et les [Viewers](Rendering.md) s'abonnent aux objets de la cell auxquels ils peuvent s'abonner. D'autres callbacks au niveau des Behaviours sont appelés au même moment, afin de pouvoir track l'évolution du changement de cell depuis le [Scripting](Projects/Engine%20programming/CherryCrisis/Wiki/Scripting.md).  
 Un objet qui change de cellule peut appartenir à deux cellules à la fois s'il se trouve entre deux portails. Pour se faire, un objet ne se *retire jamais réellement* d'une cell, il rejoint une cellule, ou alors il l'a quitte. Si l'objet ne quitte jamais une cell, alors il lui appartient.
 
 ## UML: <a name="uml"></a>
@@ -28,7 +28,7 @@ Un objet qui change de cellule peut appartenir à deux cellules à la fois s'il 
 L'utilisateur peut créer une nouvelle cell et y ajouter déplacer objets. Créer des portails et les liés à la cell créer afin de le traverser et de changer de cell.
 
 ## A venir : <a name="coming-next"></a>
-[Sérialization](Serialization.md) des cells créées depuis l'éditeur.
+[Sérialization](Projects/Engine%20programming/CherryCrisis/Wiki/Serialization.md) des cells créées depuis l'éditeur.
 
 ## References : <a name="references"></a>
 * https://docs.panda3d.org/1.10/python/programming/render-attributes/occlusion-culling/portal-culling

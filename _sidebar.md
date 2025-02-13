@@ -11,16 +11,16 @@ Table of contents
 **Documentation:**  
 [Cell system](cell system)  
 [Rendering](Rendering.md)  
-[Scripting](Scripting.md)  
+[Scripting](Projects/Engine%20programming/CherryCrisis/Wiki/Scripting.md)  
 [Resource Manager](Resource Manager)  
 [ThreadPool](ThreadPool.md)  
 [Event System](Event System)  
 [Input Manager](Input Manager)  
 [Physic Manager](Physic Manager)  
-[Serialization](Serialization.md)  
+[Serialization](Projects/Engine%20programming/CherryCrisis/Wiki/Serialization.md)  
 [Picking](Picking.md)  
 [Game Building](Game Building)  
-[Editor](Editor.md)  
+[Editor](Projects/Engine%20programming/CherryCrisis/Wiki/Editor.md)  
 
 
 **Organization:**  
